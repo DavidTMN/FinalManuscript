@@ -1,0 +1,82 @@
+\contentsline {paragraph}{}{ii}{}%
+\contentsline {chapter}{ABSTRACT}{iv}{}%
+\contentsline {paragraph}{ }{iv}{}%
+\contentsline {chapter}{\hspace *{30pt}\numberline {I} INTRODUCTION}{1}{}%
+\contentsline {section}{\numberline {1.1}Context of Study}{1}{}%
+\contentsline {section}{\numberline {1.2}Research Questions}{4}{}%
+\contentsline {section}{\numberline {1.3}Research Objectives}{5}{}%
+\contentsline {section}{\numberline {1.4}Scope and Limitations of the Study}{6}{}%
+\contentsline {section}{\numberline {1.5}Significance of the Study}{7}{}%
+\contentsline {chapter}{\hspace *{30pt}\numberline {II} REVIEW OF RELATED LITERATURE}{9}{}%
+\contentsline {section}{\numberline {2.1}Introduction}{9}{}%
+\contentsline {section}{\numberline {2.2}Contextual Foundations}{9}{}%
+\contentsline {subsection}{\numberline {2.2.1}Modern Retail Industry in the Philippines }{9}{}%
+\contentsline {subsubsection}{Philippine Retail Industry}{10}{}%
+\contentsline {subsubsection}{Local Slotting Practices}{12}{}%
+\contentsline {subsubsection}{Visual Hierarchy and Brand Dominance }{13}{}%
+\contentsline {subsubsection}{Modernization of Advertising}{16}{}%
+\contentsline {subsection}{\numberline {2.2.2}Digital Merchandising Tools and Software}{17}{}%
+\contentsline {subsubsection}{Evolution and Usage of Planogramming Software}{18}{}%
+\contentsline {subsubsection}{Existing Planogramming Software in the Retail Industry}{19}{}%
+\contentsline {subsubsection}{Analysis of Gaps and Limitations in Existing Planogramming Software}{20}{}%
+\contentsline {subsection}{\numberline {2.2.3}Virtual Environments as Research and Analytical Tools}{23}{}%
+\contentsline {subsubsection}{Validation of User Behavior in Virtual Retail Environments}{23}{}%
+\contentsline {subsubsection}{Virtual Retail Environments as Systems for Research}{24}{}%
+\contentsline {section}{\numberline {2.3}Technological Literacy}{25}{}%
+\contentsline {subsection}{\numberline {2.3.1}Data Processing and Translation}{25}{}%
+\contentsline {subsubsection}{The Goal of Data-Driven Planogramming Software}{26}{}%
+\contentsline {subsubsection}{Methods for Formatting and Processing Data}{27}{}%
+\contentsline {subsubsection}{Comparative Analysis of Existing Methods}{28}{}%
+\contentsline {subsubsection}{Proposed Hybrid Data Pipeline}{29}{}%
+\contentsline {subsection}{\numberline {2.3.2}Blender Framework and Ecosystem}{30}{}%
+\contentsline {subsubsection}{Blender as a Tool to Create Complex Packaging Formats}{30}{}%
+\contentsline {subsubsection}{3D Texture Mapping (UV Mapping) for Branding}{31}{}%
+\contentsline {subsubsection}{Optimization for Hardware Constraints}{32}{}%
+\contentsline {subsection}{\numberline {2.3.3}Unreal Engine Framework}{33}{}%
+\contentsline {subsubsection}{Introduction to Unreal Engine as a Leading Game Engine}{33}{}%
+\contentsline {subsubsection}{Technical Strengths and Features}{34}{}%
+\contentsline {subsubsection}{Comparative Analysis: UE5 vs Unity}{36}{}%
+\contentsline {section}{\numberline {2.4}Deployment and Visualization}{37}{}%
+\contentsline {subsection}{\numberline {2.4.1}Characteristics and Metrics for Usability in VR}{37}{}%
+\contentsline {subsubsection}{Previous Studies on Usability Testing in VR}{37}{}%
+\contentsline {subsubsection}{Metrics and Questionnaires for Usability Testing}{39}{}%
+\contentsline {subsection}{\numberline {2.4.2}Optimization for VR}{42}{}%
+\contentsline {subsubsection}{Human Computer Interaction or UI/UX Design for VR}{42}{}%
+\contentsline {subsubsection}{Performance Engineering and Optimization using Unreal Engine}{44}{}%
+\contentsline {chapter}{\hspace *{30pt}\numberline {III} METHODOLOGY}{46}{}%
+\contentsline {section}{\numberline {3.1}Research Design}{46}{}%
+\contentsline {subsection}{\numberline {3.1.1}Overall Research Approach}{46}{}%
+\contentsline {subsection}{\numberline {3.1.2}Research Framework}{47}{}%
+\contentsline {subsection}{\numberline {3.1.3}Softwares Tools and Platforms Used}{49}{}%
+\contentsline {section}{\numberline {3.2}Asset Development}{50}{}%
+\contentsline {subsection}{\numberline {3.2.1}Product Selection and Specifications}{50}{}%
+\contentsline {subsection}{\numberline {3.2.2}3D Modeling Workflow}{52}{}%
+\contentsline {subsection}{\numberline {3.2.3}2D-to-3D Texture Mapping}{57}{}%
+\contentsline {subsection}{\numberline {3.2.4}Technical Constraints}{60}{}%
+\contentsline {section}{\numberline {3.3}Unreal Engine Pipelines}{62}{}%
+\contentsline {subsection}{\numberline {3.3.1}Import and Conversion Protocol}{62}{}%
+\contentsline {subsection}{\numberline {3.3.2}Texture Mapping Interface}{64}{}%
+\contentsline {section}{\numberline {3.4}Level Design and Environmental Logic }{65}{}%
+\contentsline {subsection}{\numberline {3.4.1}Core Objects and Definitions}{66}{}%
+\contentsline {subsubsection}{Products}{66}{}%
+\contentsline {subsubsection}{Display Types}{66}{}%
+\contentsline {subsubsection}{Display Zones}{69}{}%
+\contentsline {subsubsection}{Shelf Tiers}{72}{}%
+\contentsline {subsection}{\numberline {3.4.2}Level Structure and Rationale}{75}{}%
+\contentsline {subsection}{\numberline {3.4.3}Automated Shelf Population}{79}{}%
+\contentsline {subsection}{\numberline {3.4.4}User Parameters, Locomotion and Control}{82}{}%
+\contentsline {section}{\numberline {3.5}Gaze Behavior Tracking}{84}{}%
+\contentsline {subsection}{\numberline {3.5.1}Gaze Behavior Setup}{84}{}%
+\contentsline {subsection}{\numberline {3.5.2}Metrics Collected}{85}{}%
+\contentsline {subsection}{\numberline {3.5.3}Data Collection Protocol}{86}{}%
+\contentsline {section}{\numberline {3.6}Usability Evaluation}{87}{}%
+\contentsline {subsection}{\numberline {3.6.1}Instruments Used}{87}{}%
+\contentsline {subsection}{\numberline {3.6.2}Participant Selection and Procedure}{88}{}%
+\contentsline {subsection}{\numberline {3.6.3}Data Analysis Approach}{88}{}%
+\contentsline {chapter}{\hspace *{30pt}\numberline {IV} RESULTS AND DISCUSSION}{91}{}%
+\contentsline {chapter}{\hspace *{30pt}\numberline {V} CONCLUSIONS}{92}{}%
+\contentsline {chapter}{\hspace *{30pt}\numberline {VI} RECOMMENDATIONS}{93}{}%
+\contentsline {chapter}{\MakeUppercase []{Bibliography}}{94}{}%
+\contentsline {chapter}{Appendices}{107}{}%
+\contentsline {chapter}{Appendix \hspace *{30pt}\numberline {I} Sample Appendix One}{1}{}%
+\contentsline {chapter}{Appendix \hspace *{30pt}\numberline {II} Sample Appendix Two}{2}{}%

@@ -1,0 +1,434 @@
+\chapter{METHODOLOGY}
+
+\section{Research Design}
+
+\subsection{Overall Research Approach}
+This study employs a two-phase research approach structured around the nature of its research questions. The first phase is developmental, concerned with the design and construction of the virtual supermarket simulator as a functional software system. The second phase is evaluative, treating the simulator as a controlled research platform for examining consumer behavior within a virtual retail environment. This distinction reflects two fundamentally different relationships between the researcher and the system being studied. In the developmental phase, the system is the subject of inquiry. In the evaluative phase, the system is the instrument of inquiry.
+
+The developmental phase addresses research questions concerned with how the simulator was designed and how well it performs for its intended users. These questions cover the mechanisms through which environmental realism is achieved in the context of Filipino retail, the degree to which the CSV-based shelf configuration system accommodates non-technical users, and the effectiveness of the 2D-to-3D asset mapping workflow as measured by task-completion time and error rate. Usability is assessed at the end of this phase using the Virtual Reality Neuroscience Questionnaire (VRNQ). This instrument provides a structured quantitative account of the system's quality across four domains: user experience, game mechanics, in-game assistance, and VR-Induced Symptoms and Effects (VRISE).
+
+The validation phase then redirects the focus from the user-facing design to the system’s technical utility. Having established the simulator as a usable environment, this phase focuses on proving the application’s capacity to support retail research. This is achieved through a technical audit of the system’s head-directed gaze estimation and data logging capabilities. The validation determines to what extent the application accurately captures how product visual attributes (e.g., logo, color, shape) and shelf positioning relate to automated dwell-time metrics, and how the system manages the tracking of surrounding environmental factors within defined Areas of Interest (AOIs).
+
+\subsection{Research Framework}
+The study adopts a sequential mixed-methods design, in which distinct forms of data are collected across the two research phases and integrated at the level of interpretation. This framework is appropriate given the study's dual aims: to produce a validated software system and to demonstrate that system’s utility as a platform for empirical retail behavior research.
+
+In the developmental phase, data collection combines quantitative performance metrics, specifically task-completion time and error rates from workflow trials, with the VRNQ. Unlike general usability scales, the VRNQ is utilized to benchmark the system against established minimum and parsimonious cut-off thresholds (greater than or equal to 30 out of 35). This ensures the system meets the neurological and ergonomic standards required for high-fidelity VR research. The VRISE subscale is particularly vital, verifying that the texture-mapping and environmental rendering do not induce visual fatigue or disorientation, which would otherwise confound future research data.
+
+In the validation phase, the framework shifts to technical system-testing. Data collection centers on the reliability of the head-gaze raycasting system. Total Dwell Time serves as the primary metric, acting as a head-directed proxy for consumer interest and product salience. The technical validation involves auditing the precision of AOI (Area of Interest) triggers and the consistency of the exported gaze-logs. This ensures that the system can distinguish between a user’s attention to a target product versus neighboring visual stimuli with high temporal and spatial resolution.
+
+This framework positions the study at the intersection of software development research and behavioral research methods, reflecting the dual nature of the VR supermarket simulator as a system built for non-technical creators and a tool technically validated for retail analysis.
+
+\subsection{Softwares Tools and Platforms Used}
+The development of the VR supermarket simulator was carried out using a combination of 3D modeling, texturing, and real-time rendering tools. Blender (version 5.0.1), utilizing the Eevee engine, served as the primary software for 3D asset creation, handling mesh modeling, UV unwrapping, and initial texture setup. Its open-source accessibility and robust UV editing tools made it well-suited for producing retail assets at the polygon counts required for real-time performance.
+
+The resulting assets were exported in the FBX format and imported into Unreal Engine (version 5.7), which serves as the core platform for virtual environment construction, level assembly, and user interaction logic. Unreal Engine was selected for its advanced Nanite and Lumen systems and its Blueprints Visual Scripting, which facilitated the complex 2D-to-3D texture mapping logic. C++ was utilized for the pipeline of transforming CSV data into populated virtual shelves. Gaze behavior tracking was implemented through the OpenXR API and the Unreal Engine XR Interaction Toolkit, specifically utilizing a Head-Gaze Raycaster. This software stack bypasses the need for dedicated eye-tracking hardware by deriving a focal vector from the Meta Quest 3’s center-eye anchor. Usability data was collected through an implementation of the Virtual Reality Neuroscience Questionnaire (VRNQ) and processed using Microsoft Excel for descriptive statistical analysis and benchmarking against established parsimonious thresholds.
+
+\section{Asset Development}
+
+\subsection{Product Selection and Specifications}
+In deciding which products to model and develop for the asset library of the application, the researchers looked towards leading fast-moving consumer goods (FMCG) items in the Philippines, while taking into account packaging variety for a more diverse repository of models.
+
+The Kantar Worldpanel Brand Footprint study in the Philippines released a 2023 report detailing Filipino consumer behavior, as well as listing the top 10 FMCG brands in 2022. The researchers took into account this ranking when considering the preset brands to be available in the application, and the kinds of packaging these products have. Furthermore, the study found that Filipino consumers have turned to downsizing, or buying smaller and cheaper versions of products, due to inflation. As such, providing models of products in smaller packaging or sachets was deemed necessary.
+
+In addition to brand popularity and consumer behavior, the researchers considered different FMCG categories such as food, beverages, and toiletries to have a balanced library. Furthermore, to ensure diversity and provide users with a wide range of choices for products they could insert, packaging variety was taken into account. The researchers specifically included products whose packaging designs varied significantly from one another.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.35\textwidth]{Figures/delmonte_sachet.png}
+  \caption{Sachet Packaging}
+  \label{fig:delmonte_sachet}
+\end{figure}
+
+The researchers decided on modeling Cream Silk (bottle), Safeguard (bar soap), Datu Puti (bottle), and Surf (sachet) due to their status as some of the most chosen brands and their unique packaging. Upon deciding on which product designs to model, the researchers visited a supermarket and documented products that could be replicated for the repository. 
+
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.65\textwidth]{Figures/detergent.png}
+  \caption{Laundry Detergent Bottles}
+  \label{fig:detergent}
+\end{figure}
+
+
+\subsection{3D Modeling Workflow}
+The researchers used Blender 5.0.1 to create the 3D models of Filipino-specific products, in particular, sachets and a bottle typically used for toiletries. Tide sachets and a Cream Silk bottle were used as reference. To reduce the models’ complexities, not every detail found in the reference products was replicated, instead prioritizing more recognizable characteristics.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.5\textwidth]{Figures/tide_sachet.png}
+  \caption{Tide Sachets}
+  \label{fig:tide_sachet}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.5\textwidth]{Figures/creamsilk_bottle.jpg}
+  \caption{Cream Silk Bottle}
+  \label{fig:creamsilk_bottle}
+\end{figure}
+
+For the toiletry bottle, the aim was to create a generic bottle that is wider and flat at the top, with the cap at the bottom. The researchers began with a cylinder mesh. For a lower polygon count, only 32 vertices were set. To create the general shape that is wider at the top, a loop cut was created at the top of the cylinder and scaled to be wider on the z-axis, then it was flattened by scaling that same loop to be narrower on the x-axis. The rounded curve was done by creating another loop cut where the curve should occur, selecting these vertices, moving it upwards, then adjusting the fallout. For it to later connect to the bottle cap, a small extension was added at the bottom of the bottle by selecting the bottom face, insetting it slightly, extruding it, then adding a loop cut at the bottom. Finally, the entire mesh was selected and shaded smooth. The main body is composed of 192 vertices, 161 faces, and 350 triangles.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.68\textwidth]{Figures/32-vertex_cylinder.png}
+  \caption{32-Vertex Cylinder}
+  \label{fig:32-vertex_cylinder}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.68\textwidth]{Figures/toiletry_bottle_body.png}
+  \caption{Toiletry Bottle Body}
+  \label{fig:toiletry_bottle_body}
+\end{figure}
+
+The cap was created by adding another cylinder mesh with 32 vertices and aligning it with the main body of the bottle. This was done by scaling it to a slightly smaller size on the x and y-axes, then overlapping it with the slight extension that was created at the bottom of the body. The top face of the cap was deleted to further lower the polygon count. The mesh was then selected and shaded smooth. The cap is composed of 32 vertices, 17 faces, and 46 triangles. In total, the entire model is composed of 224 vertices, 178 faces, and 396 triangles.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.68\textwidth]{Figures/bodycap.png}
+  \caption{Combined Body and Cap}
+  \label{fig:bodycap}
+\end{figure}
+
+To replicate the usual material of such products, the researchers added material properties to each mesh as shown in the table below.
+
+\begin{table}[H]
+\small
+\centering
+\caption{Material Properties}
+\begin{tabular}{|p{4cm}|p{4.5cm}|p{4.5cm}|}
+\hline
+ & Main Body & Cap \\ \hline
+Surface Roughness & 0.200 & 0.300 \\ \hline
+Coat Weight & 0.200 & 0.400 \\ \hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.68\textwidth]{Figures/bottle_material.png}
+  \caption{Toiletry Bottle with Material Properties}
+  \label{fig:bottle_material}
+\end{figure}
+
+Packaging not specific to the Filipino market, such as boxes and cans, were outsourced as there are already many models available for these types of products. Similarly, shelf designs like gondola shelves are standard and used in many different kinds of retail environments. As such, these were also outsourced due to already existing models and in order to prioritize the development of other assets.
+
+\subsection{2D-to-3D Texture Mapping}
+For the pre-existing products that are available to users without needing to import their own designs, textures were mapped onto the 3D assets by importing 2D images and manually wrapping them around the model. This process was done in Blender. Under the Shader tab, a new Image Texture with the desired design was added and connected to the base color of the mesh, with the Extension set to Clip. This was then modified to properly fit the mesh under the UV Editing Tab. Since the Cream Silk bottle in particular only needs the design on the front of the bottle to be visible, only the front faces were given the base color with the image texture. The rest of the faces were set to have a white base color.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.68\textwidth]{Figures/added_image_texture.png}
+  \caption{Added Image Texture}
+  \label{fig:added_image_texture}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.68\textwidth]{Figures/before_alignment.png}
+  \caption{Before Manual Modification}
+  \label{fig:before_alignment}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.68\textwidth]{Figures/after_alignment_with_uv_editing_tab.png}
+  \caption{After Alignment in the UV Editing Tab}
+  \label{fig:after_alignment_with_uv_editing_tab}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.68\textwidth]{Figures/final_creamsilk_bottle.png}
+  \caption{Final Cream Silk Bottle}
+  \label{fig:final_creamsilk_bottle}
+\end{figure}
+
+\subsection{Technical Constraints}
+The researchers collated a set of different packaging types that are commonly found together in a supermarket. In order to determine limitations in polygon count to balance both realism and performance, the researchers created multiple versions of this set of products that fall within varying ranges of polygon counts. 
+
+The VR device used in this study is the Meta Quest 3, which can handle approximately 500k–750k triangles per frame at 90 FPS\cite{StraySpark2026}. A study by Geris, et al\cite{Geris2024}.  (2024) found that an average latency of 16.4 ms and an average FPS of 70.4 was optimal for a VR application. Due to the high density of products stocked on shelves, the ranges tested by the researchers were small and narrow. Taking into account the other assets (i.e. shelves), and assuming around 100 items stocked in a shelf, the following ranges were decided upon:
+\begin{itemize}
+    \item Low: \textless500 triangles (\textless5,000 triangles total)
+    \item Medium: 500–1,000 triangles (5,000–10,000 triangles total)
+    \item High:  1,000–1,500 triangles (10,000–15,000 triangles total)
+\end{itemize}
+The assets under each category were imported into Unreal Engine 5 and were arranged following a uniform layout. Their performance was evaluated based on frame rate and latency. These metrics were chosen as they are considered to be crucial in user comfort and perceived realism in VR applications\cite{Geris2024}. Generally, a higher polygon count indicates smoother and more detailed graphics, but a lower polygon count may be preferred if the performance does not reach optimal performance.
+
+Additionally, because the researchers focused on creating accurate models of Filipino products, less emphasis was placed on manually developing the 3D environmental assets. Unless otherwise specified, necessary fixtures, such as gondola shelves or cashier counters, were outsourced from external repositories, including BlenderKit and Sketchfab.
+
+\section{Unreal Engine Pipelines}
+The initial goal of the Unreal Engine pipeline was to maintain scale, detail, and textures through the importing and exporting process. As such, the following default configurations were defined and preliminary steps were taken. It is important to note that these configurations are tentative, as parameters and settings may be subject to change as development continues.
+
+\subsection{Import and Conversion Protocol}
+The pipeline for bringing Blender-created assets into Unreal Engine began with exporting models in the FBX format, which served as the standard interchange format between the two applications. During the FBX export process in Blender, specific settings were configured to ensure compatibility with Unreal Engine. The forward axis was set to X and the up axis to Z to match Unreal Engine's coordinate system, as Blender uses a Z-up right-handed coordinate system while Unreal Engine uses a Z-up left-handed system. Failing to account for this results in models appearing rotated 90 degrees upon import. The scale was also set to 1.0 and the Apply Unit option was enabled to prevent scale discrepancies between the two applications. Additionally, animations were turned off because the products are to act as static objects within the environment. 
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.68\textwidth]{Figures/blender_export_options.png}
+  \caption{Export Options in Blender}
+  \label{fig:blender_export_options}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.68\textwidth]{Figures/export_to_fbx_prompt.png}
+  \caption{Export to FBX prompt}
+  \label{fig:export_to_fbx_prompt}
+\end{figure}
+
+
+
+Only the relevant geometry and UV maps were included in the export to keep file sizes manageable, which was particularly important given the number of product assets the application would need to load simultaneously. 
+
+Upon importing the FBX into Unreal Engine, Auto Generate Collision was disabled as the application does not require physics interactions for product assets. The Import Uniform Scale was set to 1.0 to maintain consistency with the scale established in Blender, and material import settings were configured to generate or reattach material instances.
+
+\subsection{Texture Mapping Interface}
+Each 3D model in the asset library was given its own dedicated UV map and channel to ensure that 2D texture is applied consistently and correctly. This was done by unwrapping each model to generate a 2D representation of their surface. This enables the user to upload their 2D texture and have it projected on the 3D models with precision without having to manually align them. Furthermore, a Material Instance was created per product so assigning a texture to each one does not alter the base material, allowing it to be used for multiple different brands and products. These instances inherit the properties of the base material while allowing the modification of various parameters.
+
+Unreal Engine 5 makes use of material parameter expressions that indicate properties that may be overridden or modified at runtime. One such expression is the TextureSampleParameter2D, that functions as a texture sample that can be modified in Material Instances through code. Every material assigned to each model contains this parameter. This allows texture replacement when a user uploads a texture through the interface. At runtime, the system sets the texture parameter on each model based on what is connected to its Material Instance. The engine then applies the updated texture to the model using its assigned UV map.
+
+When the user decides to import their own texture on a particular model, an interface will appear where they may upload a 2D image file into the system. The corresponding UV map will appear on their screen alongside their uploaded texture. The interface will provide a preview of the alignment of the texture on the map, and after the user verifies that everything is correct, the system will automatically update the TextureSampleParameter2D at runtime. Once the parameter value has been updated, the engine re-renders the asset with the updated texture.
+
+\section{Level Design and Environmental Logic
+}
+The environment is designed to bridge the gap between flexibility and real-world retail logic. To ensure the simulation provides a valid representation of the Filipino shopping experience, the design focuses on four primary points: Products, Display Types, Display Zones and Shelf Tiers. 
+
+\subsection{Core Objects and Definitions}
+
+\subsubsection{Products}
+Products served as the primary experimental variables for user interaction. As discussed in the previous section, these assets were modeled after local Filipino products to achieve realism. Emphasis was placed on sachet-style and unique packaging shapes specific to the Filipino context.
+\begin{itemize}
+    \item Dimensions: Each product was defined by specific Width, Height, and Depth parameters, which were set during the modeling phase or defined via the CSV population system.
+    \item Logical Mapping: Products were identified and mapped to unique IDs during the creation phase.  These unique IDs were used as the primary input parameters for the CSV files to automate shelf population. Further technical information regarding the data structure of these files is provided in the subsequent section.
+\end{itemize}
+
+\subsubsection{Display Types}
+The following table defines the specific retail fixtures used within the simulation, derived from field observations of Philippine supermarkets
+
+\begin{table}[H]
+\small
+\centering
+\caption{Display Types Dictionary}
+\begin{tabular}{|p{4cm}|p{9cm}|}
+\hline
+\textbf{Display Type} & \textbf{Description} \\ \hline
+Gondola Shelf & These consisted of standard, double-sided tiered levels that served as the primary structure for product arrangements. \\ \hline
+Glass-Top Chest Freezer & This utilized a horizontal orientation with transparent sliding lids to represent the storage of frozen goods. \\ \hline
+Glass Door Merchandiser & This utilized vertical glass doors and tiered levels to display chilled beverages and perishable items. \\ \hline
+Free Standing Display Unit (FSDU) & These were isolated, portable fixtures used to highlight specific promotional items or seasonal products. \\ \hline
+Hooks & This utilized metal pegboards to facilitate the hanging of sachet-packaged products. \\ \hline
+Euro/Produce Table & These consisted of open-access tables designed for the bulk display of fresh produce. \\ \hline
+\end{tabular}
+\end{table}
+
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.7\textwidth]{Figures/catalog_display_types.png}
+  \caption{Visual Catalog of Display Types}
+  \label{fig:catalog_display_types}
+\end{figure}
+
+
+\subsubsection{Display Zones}
+The virtual environment was partitioned into distinct zones to categorize the various shopping behaviors and navigational paths observed in Philippine supermarkets. These zones were divided into Aisle Zones and Positional Zones.
+
+\begin{enumerate}
+\item Aisle
+
+These zones defined the specific segments within a standard shelving row.
+
+\begin{table}[H]
+\centering
+\caption{Data Dictionary: Aisle Zones}
+\small
+\begin{tabular}{|p{4cm}|p{9cm}|}
+\hline
+\multicolumn{1}{|c|}{\textbf{Aisle Zone}} & \multicolumn{1}{c|}{\textbf{Description}} \\ \hline
+Mid-Aisle & The central section of a shelving row. Has a shelf on both its sides. \\ \hline
+Entry-Aisle & The initial segment of a shelving row. This is the first aisle encountered when entering from a walkway. \\ \hline
+Endcap & The shelving units are located at the extreme ends of an aisle. It faces outwards. \\ \hline
+Standalone & Isolated display units positioned within an open space. \\ \hline
+\end{tabular}
+\label{tab:aisle_zones}
+\end{table}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=1.1\textwidth]{Figures/floorplan_aisle.jpg}
+  \caption{Master Environment Floor Plan: Aisle Zones}
+  \label{fig:floorplan_aisle}
+\end{figure}
+
+\item Positional
+
+These zones defined the broader geographic location of a fixture within the master store layout. Each zone significantly changed the objects in the user's peripheral space.
+
+\begin{table}[H]
+\centering
+\caption{Data Dictionary: Positional Zones}
+\small
+\begin{tabular}{|p{4cm}|p{9cm}|}
+\hline
+\multicolumn{1}{|c|}{\textbf{Positional Zone}} & \multicolumn{1}{c|}{\textbf{Description}} \\ \hline
+Perimeter & Defines the store's exterior boundaries, utilizing the perimeter walls as distinct visual anchors that minimized clutter and enabled a wider peripheral field of vision. \\ \hline
+Interior & Occupies the central floor space, where high density parallel shelving units narrowed the users' focal point. \\ \hline
+Cross-Aisle & Functions as a perpendicular walkway that intersects main aisles. Provides a visual reset and navigational direction. \\ \hline
+Checkout Counter & Represents a fixture where the users' peripheral vision is most restricted and focused. \\ \hline
+Corner & Acts as a convergence point of two perimeter walls where peripheral vision was defined by a wide field of view but a distinct lack of depth. \\ \hline
+\end{tabular}
+\label{tab:positional_zones}
+\end{table}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=1.1\textwidth]{Figures/floorplan_positional.jpg}
+  \caption{Master Environment Floor Plan: Positional Zones}
+  \label{fig:floorplan_positional}
+\end{figure}
+
+\end{enumerate}
+
+\subsubsection{Shelf Tiers}
+The application's shelf system is divided into three vertical tiers: the top shelf, the middle shelf, and the bottom shelf, each representing a distinct zone of product placement within a standard Filipino supermarket gondola.
+
+\begin{table}[H]
+\centering
+\caption{Data Dictionary: Shelf Tiers}
+\begin{tabular}{|p{4cm}|p{9cm}|}
+\hline
+\multicolumn{1}{|c|}{\textbf{Shelf Tier}} & \multicolumn{1}{c|}{\textbf{Description}} \\ \hline
+Top Shelf & The uppermost tier of the gondola, positioned above eye level. Associated with premium or less frequently accessed products due to reduced visual prominence and physical reach difficulty. \\ \hline
+Middle Shelf & The central tier of the gondola, positioned at approximately eye and waist level. Considered the highest-value placement zone as it falls within the natural line of sight and reach of the average consumer. \\ \hline
+Bottom Shelf & The lowest tier of the gondola, positioned at knee to floor level. Often used for budget products, bulk items, or products with high turnover independent of visual placement. \\ \hline
+\end{tabular}
+\label{tab:shelf_tiers}
+\end{table}
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=1.1\textwidth]{Figures/shelf_tiers.jpg}
+  \caption{Shelf Tier Illustration}
+  \label{fig:shelf_tiers}
+\end{figure}
+
+\newpage
+\subsection{Level Structure and Rationale}
+The application is structured around a series of discrete scenarios, each representing a distinct combination of shelving zones, shelving types, and product layout found in Filipino Supermarkets. Rather than presenting users with a single continuous store environment, the scenario-based approach isolates individual business cases to allow for controlled observation of user behavior within each spatial context. 
+
+This design decision is grounded in the findings of Erensoy et al. (2024), who note that VR retail environments are valued for their ability to minimize confounding variables and establish causal relationships between specific stimuli and consumer behavior. As such, each scenario was designed to replicate the physical and visual characteristics of its corresponding real-world zone. 
+
+To facilitate the creation of each distinct scenario, a master grocery store environment was recreated, containing every significant combination of positional zones, aisle zones, and display type. To optimize performance and experimental focus, each scenario is isolated within a specific store location, loading only the assets within the user’s immediate field of view and peripheral vision. Further technical details regarding this process are discussed in subsequent sections.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=1.1\textwidth]{Figures/floorplan_basic.jpg}
+  \caption{Example Floorplan of Master Environment}
+  \label{fig:floorplan_basic.}
+\end{figure}
+
+Additionally, direct reference is taken from actual supermarkets located in the Philippines. Field observations were conducted where photographs of different zones, shelf types, and objects were collected to ensure environmental accuracy. Although the 3D models are outsourced, these photographs were utilized as a primary reference to ensure that the selected assets remain consistent with the physical characteristics of local retail environments.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.4\textwidth]{Figures/endcap.png}
+  \caption{Endcap Gondola Shelf with Hooks}
+  \label{fig:endcao.}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.4\textwidth]{Figures/different_zones.png}
+  \caption{Gondola Shelves in Different Zones}
+  \label{fig:endcap}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.4\textwidth]{Figures/gondola.png}
+  \caption{Mid-Aisle Gondola located in the Interior}
+  \label{fig:gondola}
+\end{figure}
+
+Consequently, certain combinations of products and fixtures are intentionally excluded from the initial scenarios and/or master environment to prevent the creation of unrealistic scenarios that could disrupt participant immersion. For example, unexpected combinations such as fresh produce found within glass-top chest freezers located adjacent to the checkout counter will not be represented. However, while the master environment and initial  scenarios are built upon merchandising observations, the underlying CSV-driven system allows researchers the flexibility to populate any display with any product category to test specific experimental hypotheses in relation to products themselves.
+
+\subsection{Automated Shelf Population}
+To facilitate rapid iteration and experimental flexibility, the application uses a data-driven system to populate shelves. Product layouts are generated via CSV file imports, which may either be manually created or edited using the provided excel template, allowing for the precise placement of assets based on real-world planogram data. Furthermore, the application supports user customization for product textures and scenarios. This ensures that the virtual environment can be updated to reflect current branding and merchandising trends without needed structural changes to the level design.
+
+Unreal Engine serve as the functional engine that translates static CSV data into the fully realized retail environment. The process begins during the level initialization phase, where, using the native C++ language of UE5, a function parses every product entry imported from the CSV. Iterating through the data, the specific characteristics of each item is extracted, such as unique Product ID, X-Axis orientation, and Y-axis offset. The function then calculates the precise 3D world location by multiplying grid indices with a predefined spatial offset, ensuring that products are placed accurately and consistently across the virtual shelves.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=1\textwidth]{Figures/csv_template.png}
+  \caption{Sample Spreadsheet Template}
+  \label{fig:csv_template}
+\end{figure}
+
+Utilizing C++ also provides a robust framework for high-level data validation that ensures the simulation remains technically stable and meets the defined constraints. The C++ logic iterates through the row map of the imported Data Table before any actors are spawned, performing fail-fast checks for missing primary keys, malformed data, invalid data, or null references. For instance, the code can verify that a Product ID exists within the project’s asset library, effectively preventing crashes or visual errors caused by references to non-existent 3D models. The system can also validate spatial logic by checking if assigned slot coordinates exceed the physical dimensions of the shelf model or if multiple products have been assigned to the same coordinate, flagging these as collision errors.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.68\textwidth]{Figures/csv_constraints.png}
+  \caption{Contraints Located in Template}
+  \label{fig:csv_constraints}
+\end{figure}
+
+This procedural approach ensures that the virtual environment can be updated to reflect branding, merchandising, orientation, and placement alterations without requiring structural changes to the level design. By separating the content of the CSV data from the logic of the spawning engine, users can rapidly swap between different experimental scenarios, such as testing the impact of eye-level versus bottom-shelf placement, by simply re-importing a different spreadsheet. Ultimately, this alignment with industry-standard data formats allows the simulation to function as a high-fidelity tool for retail analysts, enabling them to validate shelf strategies effectively before physical implementation.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=1\textwidth]{Figures/csv_export.png}
+  \caption{Export Data as CSV}
+  \label{fig:csv_export}
+\end{figure}
+
+\subsection{User Parameters, Locomotion and Control}
+The navigation and control system for the simulation is designed to prioritize both ergonomic accuracy and technical stability. To ensure the virtual perspective simulates real life, the application includes a calibration phase where the virtual camera height is adjustable prior to navigating the scenarios. This adjustable parameter allows for precise alignment with each participant's actual physical stature. By matching the user’s real-world eye level, the system ensures that gaze angles and behavior are recorded with high ecological validity.
+
+The locomotion strategy employs a limited navigation model, specifically teleportation, which is characterized by an instantaneous change in user viewpoint when traversing distances\cite{LangbehnEike2018}. This was chosen over free navigation for several strategic reasons:
+\begin{enumerate}
+    \item Optimized Performance: The supermarket environment is built to be modular, focusing on specific product scenarios. Teleportation allows the engine to prioritize rendering resources on the active shelf module, maintaining the 90 FPS target on the Meta Quest 3 without the overhead of continuous environment streaming.
+    \item Comfort and Data Integrity: Instantaneous movement eliminates the vestibulo-ocular conflict that typically causes simulation sickness during walking movement in VR environments. This ensures that participants remain comfortable throughout the session and that their responses, as measured by the VRNQ, are focused on the retail display rather than locomotion-induced nausea.\cite {Moghadam2018}
+    \item Controlled Interaction: By limiting navigation to teleportation, the researchers can ensure that participants view the modular scenarios from designated, optimal vantage points, which standardizes the data collection for the gaze-tracking pipeline.
+\end{enumerate}
+
+\section{Gaze Behavior Tracking}
+
+\subsection{Gaze Behavior Setup}
+The Meta Quest 3 is a standalone mixed reality headset that does not include dedicated eye-tracking hardware. Consequently, this study operationalizes gaze behavior through head-directed gaze estimation, in which the forward-facing orientation of the headset is used to derive a continuous gaze ray projected from the center of the viewport into the virtual retail environment. This approach operates on the understanding that a user’s foveal attention is approximately aligned with the center of their visual field\cite{HigginsPadraig2022}. Meta Quest 3’s positional and rotational 6-degrees-of-freedom tracking data allows for gaze ray to constantly be computed relative to the virtual environment using Unreal Engine 5’s line trace raycasting system.
+
+Areas of Interest (AOIs) were then defined as three-dimensional volumes attached to individual products and shelf zones within the virtual supermarket. Gaze registration data thus reflects visual orientation towards a product.
+
+\subsection{Metrics Collected}
+The primary behavioral metric collected is dwell time, defined as the cumulative duration in milliseconds for which the head-directed gaze ray intersects a given AOI within a session. Dwell time serves as the primary proxy for visual attention and consumer interest. A gaze event is registered when the gaze ray continuously intersects an AOI for a minimum threshold of 200 milliseconds, consistent with fixation-equivalent duration thresholds reported in HMD-based gaze research \cite{Salvucci2000}. Intersections below this threshold are discarded as non-attentional. The following metrics are derived per AOI per participant:
+\begin{itemize}
+    \item Total dwell time — the sum of all valid gaze event durations directed at an AOI across the session
+    \item Gaze event count — the number of discrete valid gaze events directed at an AOI
+    \item Time to first gaze — the elapsed time from session start to the first valid gaze event on a given AOI, used as a secondary measure of product salience and visual prominence
+    \item Gaze coverage — a flag indicating whether a participant directed at least one valid gaze event at a given AOI during the session, used to compute attention reach across products
+\end{itemize}
+
+\subsection{Data Collection Protocol}
+Prior to each session, the Meta Quest 3 headset was fitted to the participant and adjusted to ensure comfortable and stable vision and wear. Upon entry into the xperimental scene, gaze logging was initiated automatically at scene load. Participants were instructed to browse around the virtual shelves at their own pace without time constraints, replicating a naturalistic shopping behavior contest as closely as the controlled environment permitted. No explicit instruction was given regarding which products to attend to, in order to avoid directing visual attention and confounding the gaze behavior data. All metrics were logged per frame to a CSV file at runtime, recording the AOI identifier, event start timestamp, event end timestamp, and computed duration. This output format was chosen to allow post-session analysis in standard data processing environments. Following the session, participants removed the headset and were administered the VRNQ immediately.
+
+\section{Usability Evaluation}
+
+\subsection{Instruments Used}
+\textbf{Virtual Reality Neuroscience Questionnaire (VRNQ).} 
+The VRNQ was selected for the study over more general usability instruments on the grounds that its domain structure is specifically calibrated to the experiential and technical characteristics of head-mounted display (HMD) systems, addressing facets such as VRISE intensity, spatial navigation quality, and in-application guidance that general-purpose instruments are not designed to capture.
+
+For the developmental phase of the study, the VRNQ is the primary metric used to evaluate the interaction between non-technical participants and the shelf-population and 2D-to-3D texture mapping systems. Analysis of the game mechanics and in-game assistance domains allow for the study to empirically determine the effectiveness with which users navigate the aforementioned systems. These scores directly answer research questions regarding system usability and the effectiveness of the design pipelines, ensuring that the software is intuitive enough for its intended user base.
+
+For the validation phase, the VRNQ serves as a foundational verification of the research environment. While this phase is evaluated through technical validation focusing on the system’s ability to accurately log head-gaze data, dwell times, and AOI hits, the VRNQ results from the first phase provide the necessary proof of system stability. By meeting VRNQ’s parsimonious cut-off scores for VRISE and user experience, the software’s capacity as a research platform may be validated. This ensures that the technical data logged is within a high-fidelity environment that is restrictedly influenced by confounding variables such as visual fatigue or disorientation that may plague otherwise unvalidated VR simulations.
+
+\subsection{Participant Selection and Procedure}
+Participants were recruited through purposive sampling from the undergraduate student body of Ateneo de Manila University, specifically targeting those currently enrolled in the BS Management program. This cohort was selected to represent the study’s target demographic: individuals with foundational knowledge of retail operations but limited technical expertise in 3D modeling or software development. This ensured the sample accurately represented the non-technical user base intended for the software.
+
+\subsection{Data Analysis Approach}
+Responses from VRNQ were analyzed across its four constituent domains: User Experience, Game Mechanics, In-game Assistance, and VRISE. Each five-item subscale was scored to identify specific functional strengths or deficiencies within the application. The aggregate and subscale scores were evaluated against the established minimum and parsimonious cut-off thresholds defined by Kourtesis et al. (2019). Achieving the parsimonious threshold serves as the primary criterion for determining that the software is research-appropriate and that user workflow is sufficiently optimized.
+
+To complement these subjective measures, objective performance data, specifically task-completion time and error rate, were analyzed to assess the system's operational efficiency and effectiveness. Task-completion time was calculated as the total duration required for participants to finalize shelf configurations and asset mappings, while error rates were derived from the frequency of syntax or placement mistakes encountered during the workflow. Rather than relying on manual observation, the application will utilize event-based logging within the Unreal Engine framework to capture precise timestamps for task-completion time, specifically tracking the duration between the initiation of the texture-mapping interface and its final save state, as well as the spreadsheet population interface and its final save state. By integrating these logs directly into the software, the researchers can ensure a higher degree of accuracy in measuring the usability of the designed user workflows.
+
+The assessment of the error rate will be standardized through a a classification system that monitors both system-level and user-interaction errors. Technical errors will be automatically logged when CSV-based imports fail due to formatting inconsistencies or missing parameters, which are known risks in automated shelf-generation software. Furthermore, user-interaction errors, such as incorrect UV map alignments, will be quantified to assess the intuitiveness of the interface. Automated error tracking will allow for an objective analysis of whether the custom-built interface successfully accommodates users who lack formal technical expertise. Descriptive statistics (means and standard deviations) are reported for both the VRNQ domains and the performance metrics to characterize the system's overall ergonomic, instructional, and functional quality.

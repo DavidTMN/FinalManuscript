@@ -1,0 +1,278 @@
+\chapter{REVIEW OF RELATED LITERATURE}
+
+\section{Introduction}
+While there already exists VR supermarket simulators, they are predominantly modeled after Western  retail environments. None consider the distinct characteristics of the Philippine retail landscape. These greatly influence the consumer’s mindset and decision-making in selecting products, and therefore should also affect a company’s decisions in branding and product placement. This chapter aims to address that gap by going through existing studies that are relevant to the development of a Philippine-focused VR supermarket simulator. It tackles local retail practices, Filipino consumer behavior, Western-focused software and its limitations, and various software and strategies that are useful for the creation of the application.
+
+% Contextual===============================================================================
+\section{Contextual Foundations}
+
+\subsection{Modern Retail Industry in the Philippines }
+Understanding the development of a Filipino-focused planogramming software requires grounding the study in the reality of local environments. To achieve this, it is necessary to first examine the local systems that mold the Philippine retail sector before diving into the technical dimensions needed to create the software. 
+
+\subsubsection{Philippine Retail Industry}
+Historically, the Philippine retail sector has become a dynamic and rapidly evolving component of the national economy. From a small base in the late 1990s, modern retail in the Philippines grew at roughly three times the rate of the country’s GDP growth. By 2010, combined sales across modern retail chains reached 13 billion USD, of which approximately 5.25 billion USD came from food sales \cite{Romo2009}.  This expansion was driven primarily by domestic retail giants such as SM and Robinsons that dominated urban centers throughout the country \cite{DuenasCaparas2006}. Their dominance prompted a formal diversification away from the traditional department stores into hypermarkets, supermarkets, convenience stores, and other locally adapted retail formats \cite{DuenasCaparas2006}. While this shift significantly expanded both the scale and complexity of the retail landscape \cite{DuenasCaparas2006}, the market remains distinctly fragmented. In this environment, large-format businesses coexist alongside independent sari-sari stores and traditional wet markets, which continue to serve most Filipino consumers \cite{Kawazu2013}.  
+
+ 
+
+The Philippine retail landscape is further characterized by “small-lot sales" and “small-quantity, small-pack sales". Store shelves carry a wide variety of products, including food and daily necessities such as shampoo and detergents, which are offered in sachets and single-use sizes. While buying products in small quantities is considerably more expensive than buying in bulk, small packages still sell well due to the low spending power of the Filipinos \cite{Kawazu2013}. 
+
+ 
+
+Given the complexity of the Filipino market, there are direct implications for how shelf space is managed and contested across its diverse retail formats. The coexistence of large supermarkets and small neighborhood stores means that merchandising decisions cannot follow a single standardized approach. Each retail format carries different product assortments, serves different income brackets, and operates under different physical constraints. Central to these decisions is the practice of slotting. Slotting is the allocation of shelf space to the manufacturer of products, often in exchange for fees. This directly affects what products appear on shelves, where they are placed, and how they compete for customer attention. Because of this, understanding how slotting operates in the Philippines is essential to developing realistic scenarios that the proposed planogramming software will use in mimicking the environment of a local grocery store. 
+
+\subsubsection{Local Slotting Practices}
+Slotting allowances have been a longstanding but often overlooked practice in the Philippine supermarket industry. Dueñas-Caparas and del Prado (2006) define slotting allowances as payments made by manufacturers to retailers to have their products displayed on store shelves. These fees include shelf-space fees, display fees, pay-to-stay fees, and failure fees \cite{DuenasCaparas2006}. Notably, these fees are often paid in lump sums or upfront. While the practice emerged from the European and American markets, it stays largely unregulated here in the Philippines, with prices being negotiated in secret and in different forms. 
+
+In practice, Philippine grocery stores organize their products into three broad categories. These are (1) food, (2) non-food, and (3) fresh and frozen. Each section has a gondola or rack where the products are put on display. The rental fees for each rack are dependent on the product category, the turnover rate of said product, the position of the rack, and other factors \cite{DuenasCaparas2006}. In 2006, the rental fee for non-food gondolas was approximately 1,500 pesos to 2,500 pesos per month. However, end racks garner higher rental fees due to the ideal location and their ability to highlight products. On the other hand, the rental fees for racks for food items can cost as high as 27,000 pesos per month. These rental fees reflect the significant competitive advantage that certain shelf locations have on the selling ability of a product. Notably, some retailers have affiliated or partnered companies in relation to manufacturing. In these scenarios, the affiliated companies have preference or priority in shelf space location over their competitors \cite{DuenasCaparas2006}. 
+
+These dynamics illustrate that shelf space in the grocery industry is not a simple logistical concern. Rather, it is an economically contested resource that contributes directly to a product’s success. The position of a product on a shelf can carry real commercial consequences for manufacturers and directly influences consumer behavior. As such, the planogramming software must account for scenarios that realistically portray the effects of slotting. Doing so will enable users to visualize and analyze how the practice affects product performance. 
+
+\subsubsection{Visual Hierarchy and Brand Dominance }
+Having previously established that shelf position carries direct commercial consequences, it also becomes necessary to examine why certain positions outperform others from a consumer perspective. This is where the principles of visual hierarchy and brand dominance become relevant. Visual hierarchy refers to the arrangement of design elements in a way that guides a person’s attention in a specific order or priority \cite{IxDF2016}. In the context of retail, visual hierarchy operates on both the level of an individual product (packaging) and at the level of the shelf.  
+
+One of the more documented components of visual hierarchy when it comes to retailing is the role of verticality. Machiels and Orth (2017) demonstrate across two controlled experiments that subtle vertical cues, such as the height of a label on a package and the vertical or horizontal orientation of a shelf display, measurably influence how customers perceive a product’s power and quality. Power is defined as the degree to which a product is judged as dominant and authoritative relative to competing products on a shelf \cite{Machiels2017}.  
+
+In the first study, participants who viewed a wine bottle with its label placed higher on the bottle rated it as more powerful than an identical bottle with a lower placement of its label \cite{Machiels2017}. A stepwise regression analysis confirmed that perceived power was a significant predictor of purchase intention, alongside perceived quality. These results show that power perception is not merely superficial but a measurable driver of consumer purchasing behavior.  
+  
+Beyond the role of individual product packaging, the vertical position of a product on the shelf also shapes consumer perception. Valenzuela et al. found through a series of lab and field studies that consumers hold well-developed spatial schemas about how products are arranged on shelves. Specifically, consumers consistently expect popular products to occupy the middle shelves, premium products to occupy the top, and cheaper products to be at the bottom \cite{Valenzuela2013}. A field study across eight supermarket chains confirmed that retailers do, in fact, place more expensive products in the top rows, meaning that consumer beliefs are not entirely unfounded \cite{Valenzuela2013}. These position-based beliefs function as heuristics. Consumers use shelf levels as a signal of a product’s quality and price before examining the product itself.  
+
+Together, these findings establish that visual hierarchy heavily influences consumer behavior. Visual hierarchy becomes a system that consumers actively read and interpret. A product’s vertical position, whether on the package or the shelf, communicates its standing relative to the products around it. This becomes the basis of brand dominance in a shelf context. Brands that occupy visually superior positions, such as the top or middle shelf, are not only seen more easily but are also perceived as more powerful and of higher quality. Additionally, these dynamics explain why elevated and eye-level shelf positions constitute premium slotting fees in Philippine supermarkets. Manufacturers are paying for the perceptual advantages that the literature discusses and confirms.   
+
+For the proposed planogramming software, these principles provide the psychological foundation for creating a wide range of scenarios. By simulating different configurations of shelf positioning and label placement, the software enables researchers to observe how subtle changes in product visualization can translate into measurable differences in consumer perception and purchase behavior. This may also position the planned software as a practical educational tool, allowing students to apply these principles to their own products. They may directly visualize how placement decisions might affect how their brand is perceived in a real store.  
+
+Having established the psychological and commercial forces that influence shelf spaces in Philippine grocery stores, the next consideration is how these principles can be translated into practical tools for retail planning 
+
+\subsubsection{Modernization of Advertising}
+Traditional advertising, which encompasses print, radio, television, and out-of-home marketing, has for decades been the cornerstone of brand and product promotion \cite{Santiago2024}. However, the effectiveness of these interruption-based models has waned as consumer attention has fragmented, which may be significantly attributed to the digital revolution in media \cite{Kang2021}. Global expenditure on digital advertising, that is, marketing solutions bound in the internet ecosystem, has increasingly surpassed TV advertising in the past decade \cite{Statista2025}. Nevertheless, many of the issues that plague traditional advertising also translate to digital issues. Studies have shown that audience fragmentation, banner blindness, and ad fatigue in consumers have shown to negatively affect customer engagement with advertising, decreasing its effectiveness \cite{Nechusta2024,Burke2005,Resnick2014,Guo2024}.
+
+However, a more granular shift has simultaneously been occurring: the rise of retail advertising \cite{Willens2024}. In contrast to general digital ads or media advertisements that focus on broad user interest, retail advertising capitalizes on high-intent spaces, and is defined as “a marketing strategy focused on promoting products or services directly to consumers within a retail environment” \cite{Chetana2023}. This modernization represents a transition from broad awareness to precise conversion, as advertising in the point-of-purchase has increased in importance \cite{POPAI2014}. Studies have shown that point-of-purchase advertising has a significant impact on customer purchasing decisions \cite{Silveira2023}. Product placement is itself a mechanism of the point-of-purchase concept. \cite{Drexler2017} Furthermore, shelf position and visual prominence have been found to influence consumer choice without conscious recognition of marketing intent, which positions itself as a potent instrument within the retail environment \cite{Chandon2009,Rajesh2019}.
+
+
+\subsection{Digital Merchandising Tools and Software}
+One of the primary technological systems of input and output in the proposed supermarket simulator is the planogramming software, which transforms tabular or otherwise 2-Dimensional data into populated fixtures in the Virtual Reality environment. In identifying the features to be implemented in this system, the researchers must assess the current state of relevant technologies. By determining the capabilities of similar existing professional software, the researchers may identify expected functionalities and gaps that could be addressed for practical use.  
+
+\subsubsection{Evolution and Usage of Planogramming Software}
+Historically, planograms were simple tools used to maximize shelf space and organize products in retail stores according to the business’s desired strategy. Before the dedicated software existed, store managers and visual merchandisers sketched hand-drawn diagrams of shelf layouts, detailing where each product would be placed on the shelves. This process was labor-intensive and time-consuming, requiring significant effort to ensure accuracy. Now, computer technology has allowed for the creation of efficient software that can visualize retail arrangements. However, modern-day planogramming software has also become increasingly complex, utilizing market and retail data, integrating machine learning analysis, and gravitating towards hyper-specific business contexts. Initial spreadsheet interfaces, while easy and simple to use, were replaced by systems that provided visual outputs of the decisions users make when manipulating their layouts \cite{HIVERY2023} . Furthermore, the shift from 2D planograms to 3D planograms has allowed for a more informed spatial understanding of retail spaces, as well as more accurate and true-to-life representations of store layouts in technology \cite{InContext2024}. 
+
+\subsubsection{Existing Planogramming Software in the Retail Industry}
+According to the analysis of Market Research Intellect \cite{MarketResearch2026}, global leaders in planogramming software include Blue Yonder, Oracle, and RELEX Solutions. Blue Yonder’s planogramming solution, marketed as “Space Planning,” utilizes Artificial Intelligence automation to generate and edit planograms, which can take user instructions, fixtures, and performance data, and output diagrams based on these details. The software also has version management, allowing users to track and have multiple versions of a planogram if needed. Furthermore, general features in planogramming software such as changing the layout and positioning of products is available in Blue Yonder’s software \cite{BlueYonder2025space}. In partnership with 3DVR Solutions, Blue Yonder also offers VR support for experiencing the created planograms \cite{BlueYonder2025vr}. 
+
+ 
+
+Oracle’s planogram software product, “Oracle AI Foundation Assortment and Space Optimization Cloud Service,” similarly has AI integration for creating and editing planograms. However, it also specifically handles certain fixture types: shelves, pegboards, freezer chests, and shelf/pegboard combinations \cite{Oracle}. Similar to the previously mentioned planogramming services, RELEX Solutions’ “planogram optimization software” implements AI generation for creating multiple diagrams. Furthermore, it integrates merchandising and store operations into the software for a centralized solution in retail operations \cite{Relex}. 
+
+ 
+
+A software of note is ReadySet VR, which is a planogramming software with direct integration of VR supermarket environments. The ReadySet VR platform provides a 3D model library full of products and fixtures, along with several pre-made store environments for grocery, drug, and convenience stores. To build a 3D planogram, users start by selecting a life-size virtual store environment, adding the appropriate fixtures, and can then upload a 2D planogram file that automatically populates in VR. VR controllers allow users to teleport around the store environment and interact with objects, rearranging, backstocking, or adding new products and signage \cite{ReadySetVR}. 
+
+\subsubsection{Analysis of Gaps and Limitations in Existing Planogramming Software}
+
+\begin{adjustwidth}{-2cm}{-2cm}
+\small
+\begin{longtable}{|p{2.5cm}|p{3cm}|p{3cm}|p{3cm}|p{3cm}|}
+\caption{Availability of Features across Planogramming Software} \label{tab:planogram} \\
+\hline
+ & \textbf{Blue Yonder} & \textbf{Oracle} & \textbf{RELEX Solutions} & \textbf{ReadySetVR} \\
+\hline
+\endfirsthead
+\hline
+ & \textbf{Blue Yonder} & \textbf{Oracle} & \textbf{RELEX Solutions} & \textbf{ReadySetVR} \\
+\hline
+\endhead
+\hline
+\multicolumn{5}{|r|}{{Continued on next page...}} \\
+\hline
+\endfoot
+\hline
+\endlastfoot
+AI Integration & $\checkmark$ & $\checkmark$ & $\checkmark$ & $\checkmark$ \\ \hline
+Product Placement Management & $\checkmark$ & $\checkmark$ & $\checkmark$ & $\checkmark$ \\ \hline
+Fixture Options & Shelves, pegboards, bins, rods, signs, dividers & Shelves, pegboards, freezer chests only & Not enumerated & Gondolas, shelves, hooks, pallets, checkout counters \\ \hline
+VR Workspace & Limited, via 3DVR Solutions partnership only & $\times$ & $\times$ & $\checkmark$ \\ \hline
+Spreadsheet Input & $\times$ & $\times$ & Limited support for importing & $\times$ \\ \hline
+Drag and Drop Input & $\checkmark$ & Not enumerated & $\checkmark$ & $\checkmark$ \\ \hline
+Existing Library of Filipino Product Models & $\times$ & $\times$ & $\times$ & $\times$ \\ \hline
+Import Custom Products & $\checkmark$ & $\checkmark$ & $\checkmark$ & $\checkmark$ \\ \hline
+\end{longtable}
+\end{adjustwidth}
+
+Despite the capabilities outlined above, existing planogramming software reveals several meaningful gaps when evaluated against the needs of a flexible, research-oriented VR retail simulation, particularly in the Filipino context. 
+
+First, the dominant software tools remain oriented toward enterprise business operations rather than academic or experimental use. Blue Yonder, Oracle, and RELEX Solutions are designed for large retail chains optimizing real inventory across hundreds of stores. Their AI features, ERP integrations, pricing structures, and computing demands are adjusted for operational scale, not for configuring controlled simulations. A key critique of even the most advanced 3D planogram tools is that they may be visually immersive but are not necessarily structurally precise. Most 3D planograms are still built on the same planning assumptions that made 2D planograms fragile in the first place, optimized for visual presentation rather than behavioral fidelity \cite{KimChoo2022}. 
+
+Second, the transition from 2D to 3D VR representation addresses some limitations but introduces others. While 2D planograms offer a flat view of the store layout, making it challenging to gauge depth and volume accurately, the move to 3D and VR introduces new demands around interaction design, hardware compatibility, and spatial accuracy that many tools have not fully resolved \cite{GilLopez2023}. 
+
+Third, the VR-integrated tools that do exist — primarily ReadySet VR — are oriented toward shopper research for consumer packaged goods (CPG) companies, not toward adjustable retail simulation for diverse research contexts. While 3D planogram software extends research capabilities through immersive virtual stores and enables teams to observe shopper behavior from gaze patterns to movement, these platforms are designed for execution validation rather than flexible environmental simulation \cite{KETRON2025639}.  
+
+These gaps collectively point to the need for a purpose-built simulation platform that integrates planogramming logic with an accessible input system and an immersive VR output, which is the contribution this study's proposed software seeks to address. 
+
+
+\subsection{Virtual Environments as Research and Analytical Tools} 
+
+\subsubsection{Validation of User Behavior in Virtual Retail Environments}
+The capacity of VR Environments as a space for retail analysis that informs real-world decisions is predicated on the ecological validity of user behavior in these spaces, often in resemblance to actual consumer behavior \cite{Xu2020}. The case for validity in VR environments rests substantially on comparative studies benchmarking virtual shopping behavior against real-world equivalents. Of particular importance to this research is the validity of gaze behavior in VR environments, of which the literature on retail environments is limited.
+
+\subsubsection{Virtual Retail Environments as Systems for Research}
+In a literature review on empirical studies of immersive VR environments, that is, VR which utilizes head-mounted displays, Erensoy et al. note that much research has been conducted on the analysis of consumer attitudes and behavior within these virtual environments \cite{Erensoy2024}. VR environments have also been used to investigate store layout more directly. Store layout experiments using virtual stores have demonstrated that shelf length and shelf orientation influence shopping and movement-related behaviors, findings that would have been logistically prohibitive to produce through physical store manipulation alone. This capacity to isolate and manipulate individual variables makes the VRE particularly valuable for planogram-related research, where the effect of shelf configuration, product positioning, and facing counts can be tested systematically \cite{Ambika2025}. 
+
+% Technological=========================================================
+\newpage
+\section{Technological Literacy}
+
+\subsection{Data Processing and Translation}
+Following the conclusion that both the contextual foundations of Philippine retail and the virtual environments through which they can be simulated have been defined, a critical component of the planned software must now be discussed. Real world retail data regarding concepts such as product placements and how many items are allocated to a specific shelf must be translated into a format that the planned software can use. Product dimensions, shelf configurations, and slotting arrangements must all be extracted, formatted, and processed before they can be rendered. Additionally, there is a need to create a system that can scale regardless of the number of different products that are to be imported into the virtual environment. As such, an understanding of the required data pipeline is crucial to creating software. 
+
+Given these objectives, the following section discusses the data structures, file formats, and mechanical requirements necessary to implement a functional, data-driven planogramming system. By bridging local retail practices with technical implementation, the researchers aim to ensure that the developed software remains accessible and relevant to various users and different scales of business operations.  
+
+\subsubsection{The Goal of Data-Driven Planogramming Software}
+Before discussing the specific data-processing methods used by established planogramming software on the market, it is necessary to understand why such methods are used. Planogramming systems rely on structured datasets to automate product import, product placement, shelf generation, and consumer behavior analysis. Companies such as BUZZ3D offer integration with csv files, which allow companies to easily import existing product data into their planogramming software \cite{Buzz3D}. This makes integration simple and efficient as it does not require extensive data reformatting. 
+
+By following a standard file format, companies can mass-import products, generate shelves, and replicate layouts across multiple instances or save files \cite{Quant}. This significantly reduces manual encoding and user error. In conjunction with this, the use of standardized file formats such as CSV and Excel Files allows non-tech personnel or consumers to operate the tool or software without needing extensive training. This makes planogramming software practical tools for exchanging market research between departments or consumers with different expertise \cite{Quant}. 
+
+\subsubsection{Methods for Formatting and Processing Data}
+To understand how data translation occurs in practice, the researchers examined different methods used in two established planogramming software: BUZZ3D and QuantRetail. While both utilize CSV and Excel spreadsheets as standard input formats, their implementation and functional constraints differ significantly.  
+
+\begin{itemize}
+    \item \textbf{Method 1: Product-Centric Database (BUZZ3D)} \\
+    In Buzz3D, CSV files are primarily used to import products into the software. Users input structured parameters such as product ID, product description, category, brand, price, dimensions, and sale price. The system uses a specific image-matching protocol where the image file name must match an existing product ID for the object to be fully rendered. 
+    
+    Once imported, these objects can be manually arranged on a 2D virtual shelving system. In this system, the CSV file functions as a product database that supplies the geometric and categorical information needed to create the objects.
+
+    \item \textbf{Method 2: Automated Shelf Generation (QuantRetail)} \\
+    QuantRetail extends the CSV and Excel functionality beyond product generation. The data files incorporate additional parameters such as shelf numbers and the number of packages in width, to automate the generation of an entire shelf. This allows for rapid replication of existing store layouts through data alone.
+\end{itemize} 
+
+\subsubsection{Comparative Analysis of Existing Methods}
+\begin{adjustwidth}{-2cm}{-2cm}    
+\begin{table}[H]
+\small
+\centering
+\caption{Comparative Analysis of Existing Methods}
+\begin{tabular}{|p{2.5cm}|p{6cm}|p{5cm}|}
+\hline
+\textbf{Method} & \textbf{Strengths} & \textbf{Limitations} \\ \hline
+Product-Centric & 
+\begin{enumerate}
+    \item High flexibility in manual arrangement.
+    \item Simple database structure.
+    \item Easy visualization of product placement.
+\end{enumerate} & 
+\begin{enumerate}
+    \item Time consuming for large-scale layouts.
+    \item Prone to manual errors.
+\end{enumerate} \\ \hline
+Automated & 
+\begin{enumerate}
+    \item Swift shelf generation.
+    \item Consistent replication of data.
+\end{enumerate} & 
+\begin{enumerate}
+    \item Rigid layout. It requires users to have prior knowledge of placement data.
+    \item Difficult to edit without changing the source file.
+\end{enumerate} \\ \hline
+\end{tabular}
+\end{table}
+\end{adjustwidth}
+
+\subsubsection{Proposed Hybrid Data Pipeline} 
+Given the information, the planned software aims to address the limitations of both methods by implementing a hybrid data pipeline. While existing software often has the user choose between manual flexibility or automated rigidity, the planned software will utilize a two-tiered system to solve this issue. The first tier will revolve around product generation and importation. The researchers will attempt to replicate BUZZ3D’s product centric system with 3D models. Users can either choose to import their own UV-Mapped models or assign UV-Mapped images to an existing 3D model. To solve the issue of manual labor, the second tier will have users import data using a spreadsheet with structured parameters to generate an initial automated shelf. 
+
+The researchers acknowledge that there will be several issues regarding this method and regarding the development of the data pipeline. First, data integrity will remain a concern. If a user provides a file with missing data, the environment may not be rendered as expected. Second, there may be issues with having users import their own 2D images for existing 3D models. However, these issues will be further discussed in the methodology section. 
+
+\subsection{Blender Framework and Ecosystem}
+The construction of a realistic 3D virtual grocery store environment requires more than spatial arrangement of products and shelves. It equally demands accurate, three-dimensional representations of the physical elements that comprise it. The shelves, products, and other physical determinants must be modeled in a way that does not misrepresent the physical reality of a local Filipino grocery store. Additionally, models must be created in a way that does not sacrifice visual fidelity or performance for one another. The tool that will be used to achieve this goal is Blender. Blender is a free, open-source 3D creation suite that provides an integrated pipeline covering modeling, texturing, mesh optimization, and creation of assets that the planned planogramming simulation requires \cite{BlenderFeatures}. 
+\subsubsection{Blender as a Tool to Create Complex Packaging Formats}
+One of the core aspects of simulating a Filipino grocery store is accurately representing its diverse packaging formats. As established in the contextual foundations, the Philippine retail landscape is characterized by single-use sachets and unconventional container shapes that differ significantly from western packaging formats. Blender's mesh modeling tools allow for the construction of highly specific geometries that can replicate these formats with precision. These tools include ways to extrude, scale, mirror, and transform 3D shapes. Furthermore, using its subdivision and sculpting systems, researchers can produce packaging models ranging from simple rectangular boxes to irregular plastic packs \cite{BlenderFeatures}. The flexibility in creating packaging provided by Blender ensures that the planned virtual environment will closely reflect the local Philippine landscape rather than a generic international equivalent. 
+
+\subsubsection{3D Texture Mapping (UV Mapping) for Branding}
+Modeling the shape of a product is only one step in the process of creating its visual identity. Branding elements such as designs, labels, and logos must also be accurately applied to the surface of each 3D model to produce convincing representations. Blender provides the tools to achieve this through UV mapping. UV mapping is a process in which the surface of a three-dimensional mesh is cut and unwrapped into a two-dimensional coordinate space, allowing textures to be projected onto the model with precision \cite{BlenderUV}.  In the context of the proposed software, UV mapping enables researchers to apply realistic product labels and designs to each asset and edit the positioning of the texture at any point of the asset creation process. This is relevant given the findings discussed in Visual Hierarchy and Brand Dominance. 
+
+\subsubsection{Optimization for Hardware Constraints}
+Three-dimensional assets produced in Blender can become polygon-dense or face-dense depending on the methods and tools used. Detailed modeling, especially sculpting, requires a high number of geometric faces to accurately represent irregular and curved surfaces. However, deploying these assets into a virtual environment introduces performance constraints. Rendering three-dimensional assets in virtual reality requires the system to process all faces at high frame rates. In the context of a grocery store, the system would then have to render hundreds of unoptimized assets, which would negatively impact optimization and user experience.  To address this, Blender provides two optimization tools: retopology and decimation. 
+
+
+Retopology refers to the manual reconstruction of a high-polygon mesh using a reduced, cleaner set of polygons that preserves the original shape while dramatically reducing computational cost \cite{BlenderRetopology}.  This is typically applied to free-form sculpted meshes or organic shapes where automated reduction of faces or vertices would distort the silhouette. In contrast, decimation is an automated process that reduces polygon count by collapsing edges, reducing vertex count, and merging faces based on a target parameter \cite{BlenderDecimate}. While simpler than retopology, it is only effective for simpler geometries where some loss of surface detail is acceptable. For the proposed software, both methods will be applied depending on the complexity of each packaging asset. The goal is to ensure that the program retains visual fidelity while not sacrificing performance. 
+
+\subsection{Unreal Engine Framework}
+\subsubsection{Introduction to Unreal Engine as a Leading Game Engine}
+Unreal Engine is a software that offers an extensive collection of tools for making virtual environments \cite{Coursera2025}. It is particularly known for its features that allow the creation and rendering of photorealistic graphics, making it ideal for developing immersive user experiences. It primarily uses the C++ programming language for scripting. While this comes with a steep learning curve, it also provides advantages compared to other mid-to-high-level programming languages \cite{Batra2025}. C++ requires the developer to manage memory allocation using stacks and heaps instead of relying on garbage collection. This greater control grants the developer the ability to only allocate memory when necessary and deallocate as soon as it is no longer required, preventing performance bottlenecks. C++ also compiles directly to machine code, bypassing the overhead of virtual machines, resulting in lower latency. 
+
+Due to this, it has become one of the current leading game engines. In a report by Video Game Insights \cite{VideoGameInsights2025}, it was recorded that 28\% of games released on Steam in 2024 were made with Unreal Engine. This comes second to the percentage of games made with Unity (51\%), but Unreal Engine games also garnered the highest share of revenue among all of the engines (31\%). The rise in popularity of this engine is primarily attributed to the features introduced in Unreal Engine 5 (UE5), most notably Nanite and Lumen. These features, that will be further discussed in another subsection, allowed for the rendering of photorealistic graphics in real-time, making UE5 the preferred engine for AAA games. Furthermore, UE5 also introduced blueprints, a node-based scripting system that enabled developers with little to no experience with C++ to still be able to create with the engine \cite{UnrealBlueprints}. 
+
+\subsubsection{Technical Strengths and Features}
+Unreal Engine is suitable for the proposed application due to its features that enable the creation of immersive 3D virtual environments. Lighting especially is crucial in ensuring that a virtual environment appears realistic. According to a study conducted by Grašić, et al. \cite{Grasic2026}, coherent lighting is critical in one’s perception of a virtual environment, and substantially increases observers’ ratings of photorealism. Interreflection, light diffusion, and shadow structures in particular are noted to contribute to this coherence. Unreal Engine 5 comes with Lumen, a new lighting system that handles dynamic global illumination and reflection in real-time. 
+
+According to UE5’s release notes and documentation \cite{UnrealReleaseNotes, UnrealLumen}, the system renders diffuse interreflection with infinite bounces and indirect specular reflections. Lumen utilizes a Surface Cache for quickly looking up lighting data at points where rays hit. It is populated by Cards, which are pre-calculated material properties of a mesh from various perspectives, that can be retrieved and generated offline. This is what makes real-time global illumination possible while still having adequate performance, although this is not the most reliable method of handling lighting. 
+
+Lumen also utilizes Screen Tracing. Instead of relying on a Surface Cache, Lumen traces the pixels visible on the screen. However, since Screen Tracing only considers the visible pixels, it may fail if no hits are found or if the rays are obscured. In such cases, Lumen provides two methods of ray tracing: Software Ray Tracing and Hardware Ray Tracing. Software Ray Tracing traces each mesh’s generated distance field and generally catches what Screen Tracing cannot. Hardware Ray Tracing provides higher quality than Software Ray Tracing and supports a larger range of geometry types as it traces the actual triangles of each mesh, but it also has a higher setup cost. 
+
+Because Lumen has to consider multiple perspectives in populating the Surface Cache, it relies on Nanite to ensure its speed in capturing scenes. Nanite is UE5’s geometry system. Nanite utilizes a highly compressed data format that is rendered using a system that is generally more efficient than traditional rendering \cite{UnrealNanite}. When activating Nanite for meshes, they are analyzed and broken down into clusters of triangles. Only the clusters that are visible on screen are kept in memory, taking up less space even when rendering complex scenes. 
+\subsubsection{Comparative Analysis: UE5 vs Unity}
+In the 2025 report by Video Game Insight \cite{VideoGameInsights2025}, Unity and Unreal Engine were found to be the two most prominent game engines with regard to the number of games created and number of units sold. To determine which is more suited to the requirements of the proposed application, the researchers compared which engine offered better options for creating immersive and realistic simulations. 
+
+ 
+
+In terms of graphics, Unreal Engine is often cited for having higher visual fidelity \cite{Gamosophy2025}. It contains features that specifically allow it to render such graphics with minimal overhead. Most notable are Nanite and Lumen, as established in the previous subsection. However, this still results in a higher demand on the GPU. Unity is more scalable across platforms, running more smoothly on lower-end devices. With this in mind, realism is a priority for the proposed application; hence, Unreal Engine is still the recommended engine, though optimizing the program remains a concern. 
+
+% Deployment and Visualization=========================================================
+\section{Deployment and Visualization}
+\subsection{Characteristics and Metrics for Usability in VR}
+\subsubsection{Previous Studies on Usability Testing in VR}
+Usability is defined as the ease of use of a system or software \cite{RamaseriChandra2019}. More formally, ISO 9241 defines usability as the degree to which a user can achieve goals with efficiency, effectiveness, and satisfaction in a specific context \cite{ISO2023}. Multiple studies have been conducted in attempts to define, dissect, and measure usability in VR specifically. 
+
+Ramaseri Chandra et al. frame VR usability as a non-functional requirement, a software quality attribute that describes how a system performs rather than what it does, and places it alongside performance as the two most universal non-functional requirements across software \cite{RamaseriChandra2019}. They further characterize the VR experience as a blend of three elements: immersion, interaction, and imagination. Immersion, in particular, is identified as a crucial focus of usability, as it determines the degree to which a user becomes part of the simulated environment. The authors additionally note that the relationship between presence and usability is mutually supportive. That is, environments with higher presence were found to favor usability, suggesting that visual fidelity is not just an aesthetic concern but a functional one. 
+
+In their research on 3D modeling, Huang \& Lee note that there are three major components in the usability of their system: interactive quality, dynamic compatibility, and flow effects \cite{Huang}. The first, interactive quality, is composed of the presence, interactivity, versatility, and learnability of the system. It was found that visual fidelity, a quality often associated with immersion, contributed to the usability of the system. Interactive feedback, tool features, and the learnability of the system itself also heavily influenced usability. Visual perspective and stability, which compose dynamic compatibility, were found to be the two biggest overall concerns for usability. The former referred to the spatial accuracy and proportionality of the system, while the latter referred to the absence of visual flickering, which was found to seriously degrade both user immersion and usability. Lastly, haptic feedback, immersion, fluency, and sound effects, which compose flow effects, were found to also be factors in usability, albeit to a lesser extent for sound. A key theoretical claim the paper makes is that usability and immersion in VR are not separate concerns — they are complementary and mutually reinforcing. Improving tool usability in a VR environment also enhances immersion, and vice versa. Although the system the authors utilized is of 3D modeling, it shares design components with virtual retail environments that may inform how usability is established in such systems. 
+
+Beyond interface design, Ramaseri Chandra et al. identify several usability issues unique to VR that are absent from standard software evaluation. These include cybersickness, a form of motion sickness caused by sensory conflict between visual and vestibular input, which they describe as a significant threat to both usability and user performance \cite{RamaseriChandra2019}. Additional concerns include visual strain from HMD calibration, reduced field of view, and haptic desensitization over extended use. Taken together, these issues suggest that usability in VR is not reducible to interface design alone, but also encompasses the physiological relationship between the user and the hardware. 
+
+Across these studies, a consistent picture emerges: VR usability is a multi-dimensional and domain-specific concern, shaped by interaction design, spatial fidelity, sensory feedback, and the hardware through which the environment is experienced. Although the systems examined, such as 3D modeling tool, and various reviewed VR environments, differ from a retail simulation context, the usability dimensions they identify are transferable, and provide a basis for evaluating the proposed system's design. 
+
+\subsubsection{Metrics and Questionnaires for Usability Testing}
+While theoretical definitions of VR usability emphasize the synergy between immersion and interaction, a practical evaluation of these systems requires standardized metrics that can quantify subjective user experiences. Historically, researchers have leaned heavily on general-purpose frameworks, most notably the System Usability Scale (SUS) developed by Brooke \cite{Brooke1995}. The SUS is a 10-item questionnaire that provides a global view of subjective usability. Its popularity in VR research stems from its high reliability, sensitivity, and the ability to derive a normalized score (0–100) for benchmarking across different platforms \cite{SauroLewis2016}. However, because the SUS was designed for traditional 2D interfaces, it fails to capture VR-specific dimensions previously identified such as spatial presence or the physiological discomforts associated with head-mounted displays. 
+
+To address these gaps, several VR-specific questionnaires have been developed, though many face challenges regarding participant fatigue and construct validity. The Virtual Reality Usability Evaluation (VRUSE), for instance, offers a comprehensive assessment across 10 factors, including simulation fidelity and help/guidance \cite{Kalawsky1999}. While thorough, its 100-item length can lead to significant user fatigue, especially in experimental sessions where the VR experience itself is brief. Similarly, the Multi-criteria Assessment of Usability for Virtual Environments (MAUVE) attempts to differentiate between system and user interfaces, assigning weights to navigation and haptic feedback \cite{Stanney2003}. Despite their depth, these older tools often lack recent validation against modern, high-fidelity VR hardware. 
+
+Kim and Rhium \cite{KimRhiu2024} propose a more contemporary approach, the Virtual Reality System Usability Questionnaire (VRSUQ). Unlike the SUS, the VRSUQ is specifically structured around three factors: System Usability, Presence, and Discomfort. It condenses the evaluation into nine items divided across three main categories. System usability includes ease of use, technical support, consistency, and confidence. Presence covers realism, immersion, and object interaction, while discomfort accounts for motion sickness and physical fatigue. By doing so, it maintains the efficiency of the SUS while incorporating critical VR metrics. This multidimensional approach acknowledges that a VR system cannot be considered "usable" if it induces nausea or fails to foster a sense of immersion, regardless of how intuitive its usage may be. 
+
+Another approach can be seen through the Virtual Reality Neuroscience Questionnaire. This is a 20-item instrument designed to assess the quality of VR software across four domans: user experience, game mechanics, in-game assistance, and VR-Induced Symptoms and Effects (VRISE). Each domain is addressed by five items, and the instrument yields both domain-level subscale scores and a combined score that can be evaluated against established minimum and cut-off thresholds, allowing for determinations of whether a VR system is suitable for use in research or clinical settings. \cite{Kourtesis2019}
+
+\subsection{Optimization for VR}
+
+
+
+Virtual reality can be a powerful tool in carrying out simulations. However, this is limited by its ability to immerse its users, and its increased demand on the GPU for proper rendering compared to simulations on flatscreen devices \cite{INAIR2026}. To effectively create a VR application, the researchers must understand the factors that contribute to the immersion of VR users, as well as proper optimization for creating VR applications using Unreal Engine. 
+
+\subsubsection{Human Computer Interaction or UI/UX Design for VR}
+The UI and UX design of VR applications have a larger impact compared to flatscreen applications. In VR, input is taken from the user's physical movement. Users are able to look around and gesture, and the camera should follow. Furthermore, VR screens are positioned much closer to the user’s eyes. As such, VR leaves users more prone to motion sickness, eyestrain, and other sources of discomfort. 
+
+ 
+A study by Mehmedova et al. \cite{Mehmedova} compiled guidelines from various literature on the topic in order to explore the effects of certain design considerations on user immersion and comfort. These guidelines were uploaded to GitHub, and a web application was created to aid in future research and application. 
+
+The guidelines were organized into five (5) categories: 
+\begin{itemize}
+    \item General VR Design \& UI/UX Principles
+    \item VR Game Design and Development
+    \item Onboarding \& Learning
+    \item Menus \& Interface Elements
+    \item Cybersickness \& User Comfort
+\end{itemize}
+
+Each category has multiple subcategories containing several detailed guidelines. The researchers created a settings menu with two (2) different designs---one following the guidelines and one not---and participants were tasked to evaluate certain aspects of each using a Likert scale. 
+
+Overall, the design that followed the proposed guidelines received higher evaluations than the one that violated them. Upon inquiry, 80\% of the participants said they preferred the former design, though qualitative results obtained from an open-ended question presented some deviation from the hypothesized results. Considering the generally positive results from the study, the researchers may use these guidelines as a reference when designing the UI/UX of the proposed application. 
+
+\subsubsection{Performance Engineering and Optimization using Unreal Engine}
+Optimization is important in any application to ensure it runs smoothly while still maintaining visual fidelity. The demand of VR on the GPU is generally higher due to the need to render two (2) images instead of one, as well as requiring a consistently high framerate and low latency to account for immersion and mitigation of motion sickness \cite{INAIR2026}. 
+
+Maurya \cite{Maurya2025} conducted a case study for optimizing Unreal Engine projects using an existing program, the Warehouse Environment. The researcher recorded the performance of the program before optimization for comparison, and followed a systematic approach of performance profiling, asset evaluation, and shader/material refinement. This resulted in improved performance, with a higher FPS and lower frame time and GPU time. 
+
+ 
+
+The researcher assessed the use of Nanite in the program, and concluded that due to the simplicity of certain assets, the use of Nanite does not produce significant results considering the high frame times for Nanite BasePass and Nanite VisBuffer. Not all assets benefitted from Nanite, so it is dependent on the asset whether or not using Nanite yields better or worse results than relying on traditional Level of Detail (LOD) systems. Furthermore, some models and meshes were unnecessarily complicated despite their simple geometric details. Replacing such graphics with less complex ones and deactivating Nanite produced better performance than activating Nanite on complex graphics. 
+
+The researcher also found that the translucent shaders used textures that were projected along three axes. This means that three textures were sampled per pixel. In order to optimize the translucent assets, the researcher took steps in simplifying the rendering path of the shading model and disabling features that seemed unnecessary to the appearance of the materials. 
+
+The final large issue the researcher discovered was that the meshes used in the program overlapped with one another. Consequently, the program had to unnecessarily render certain graphics multiple times, reducing its performance. To fix this issue, the researcher identified all meshes that overlapped with another through a Map check, and reduced those that did not significantly contribute visually.  
+
+Overall, the optimization process involved realizing how much the graphics visually benefited from complexity and considering whether this was necessary enough to warrant a sacrifice in performance.

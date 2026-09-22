@@ -1,0 +1,1203 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.9.22)  22 SEP 2026 10:21
+entering extended mode
+ restricted \write18 enabled.
+ file:line:error style messages enabled.
+ %&-line parsing enabled.
+**"c:/Users/admin/Documents/CODING/Thesis/FinalManuscript_DISCS_UG (1)/CS 197A CS Thesis Template (LaTeX)-20180622T010258Z-001/FinalManuscript.tex"
+(c:/Users/admin/Documents/CODING/Thesis/FinalManuscript_DISCS_UG (1)/CS 197A CS Thesis Template (LaTeX)-20180622T010258Z-001/FinalManuscript.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+(./discsthesis.cls
+Document Class: discsthesis 2005/05/11 v3.0 Ateneo de Manila University DISCS Thesis Class
+(c:/texlive/2026/texmf-dist/tex/latex/amsmath/amsmath.sty
+Package: amsmath 2025/07/09 v2.17z AMS math features
+\@mathmargin=\skip49
+
+For additional information on amsmath, use the `?' option.
+(c:/texlive/2026/texmf-dist/tex/latex/amsmath/amstext.sty
+Package: amstext 2024/11/17 v2.01 AMS text
+ (c:/texlive/2026/texmf-dist/tex/latex/amsmath/amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks17
+\ex@=\dimen148
+)) (c:/texlive/2026/texmf-dist/tex/latex/amsmath/amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen149
+) (c:/texlive/2026/texmf-dist/tex/latex/amsmath/amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count275
+LaTeX Info: Redefining \frac on input line 233.
+\uproot@=\count276
+\leftroot@=\count277
+LaTeX Info: Redefining \overline on input line 398.
+LaTeX Info: Redefining \colon on input line 409.
+\classnum@=\count278
+\DOTSCASE@=\count279
+LaTeX Info: Redefining \ldots on input line 495.
+LaTeX Info: Redefining \dots on input line 498.
+LaTeX Info: Redefining \cdots on input line 619.
+\Mathstrutbox@=\box53
+\strutbox@=\box54
+LaTeX Info: Redefining \big on input line 721.
+LaTeX Info: Redefining \Big on input line 722.
+LaTeX Info: Redefining \bigg on input line 723.
+LaTeX Info: Redefining \Bigg on input line 724.
+\big@size=\dimen150
+LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
+\macc@depth=\count280
+LaTeX Info: Redefining \bmod on input line 904.
+LaTeX Info: Redefining \pmod on input line 909.
+LaTeX Info: Redefining \smash on input line 939.
+LaTeX Info: Redefining \relbar on input line 969.
+LaTeX Info: Redefining \Relbar on input line 970.
+\c@MaxMatrixCols=\count281
+\dotsspace@=\muskip17
+\c@parentequation=\count282
+\dspbrk@lvl=\count283
+\tag@help=\toks18
+\row@=\count284
+\column@=\count285
+\maxfields@=\count286
+\andhelp@=\toks19
+\eqnshift@=\dimen151
+\alignsep@=\dimen152
+\tagshift@=\dimen153
+\tagwidth@=\dimen154
+\totwidth@=\dimen155
+\lineht@=\dimen156
+\@envbody=\toks20
+\multlinegap=\skip50
+\multlinetaggap=\skip51
+\mathdisplay@stack=\toks21
+LaTeX Info: Redefining \[ on input line 2950.
+LaTeX Info: Redefining \] on input line 2951.
+) (c:/texlive/2026/texmf-dist/tex/latex/psnfss/newcent.sty
+Package: newcent 2020/03/25 PSNFSS-v9.3 (SPQR) 
+) (c:/texlive/2026/texmf-dist/tex/latex/graphics/epsfig.sty
+Package: epsfig 2024/01/14 v1.7b (e)psfig emulation (SPQR)
+ (c:/texlive/2026/texmf-dist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2024/12/31 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+ (c:/texlive/2026/texmf-dist/tex/latex/graphics/keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks22
+) (c:/texlive/2026/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
+ (c:/texlive/2026/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+) (c:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 106.
+ (c:/texlive/2026/texmf-dist/tex/latex/graphics-def/pdftex.def
+File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
+))
+\Gin@req@height=\dimen157
+\Gin@req@width=\dimen158
+)
+\epsfxsize=\dimen159
+\epsfysize=\dimen160
+) (c:/texlive/2026/texmf-dist/tex/latex/amsfonts/amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+ (c:/texlive/2026/texmf-dist/tex/latex/amsfonts/amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+)) (c:/texlive/2026/texmf-dist/tex/latex/tools/calc.sty
+Package: calc 2025/03/01 v4.3b Infix arithmetic (KKT,FJ)
+\calc@Acount=\count287
+\calc@Bcount=\count288
+\calc@Adimen=\dimen161
+\calc@Bdimen=\dimen162
+\calc@Askip=\skip52
+\calc@Bskip=\skip53
+LaTeX Info: Redefining \setlength on input line 86.
+LaTeX Info: Redefining \addtolength on input line 87.
+\calc@Ccount=\count289
+\calc@Cskip=\skip54
+) (c:/texlive/2026/texmf-dist/tex/latex/tools/multicol.sty
+Package: multicol 2025/10/21 v2.0b multicolumn formatting (FMi)
+\c@tracingmulticols=\count290
+\mult@box=\box55
+\multicol@leftmargin=\dimen163
+\c@unbalance=\count291
+\c@collectmore=\count292
+\doublecol@number=\count293
+\multicoltolerance=\count294
+\multicolpretolerance=\count295
+\full@width=\dimen164
+\page@free=\dimen165
+\premulticols=\dimen166
+\postmulticols=\dimen167
+\multicolsep=\skip55
+\multicolbaselineskip=\skip56
+\partial@page=\box56
+\last@line=\box57
+\mc@boxedresult=\box58
+\maxbalancingoverflow=\dimen168
+\mult@rightbox=\box59
+\mult@grightbox=\box60
+\mult@firstbox=\box61
+\mult@gfirstbox=\box62
+\@tempa=\box63
+\@tempa=\box64
+\@tempa=\box65
+\@tempa=\box66
+\@tempa=\box67
+\@tempa=\box68
+\@tempa=\box69
+\@tempa=\box70
+\@tempa=\box71
+\@tempa=\box72
+\@tempa=\box73
+\@tempa=\box74
+\@tempa=\box75
+\@tempa=\box76
+\@tempa=\box77
+\@tempa=\box78
+\@tempa=\box79
+\@tempa=\box80
+\@tempa=\box81
+\@tempa=\box82
+\@tempa=\box83
+\@tempa=\box84
+\@tempa=\box85
+\@tempa=\box86
+\@tempa=\box87
+\@tempa=\box88
+\@tempa=\box89
+\@tempa=\box90
+\@tempa=\box91
+\@tempa=\box92
+\@tempa=\box93
+\@tempa=\box94
+\@tempa=\box95
+\@tempa=\box96
+\@tempa=\box97
+\@tempa=\box98
+\c@minrows=\count296
+\c@columnbadness=\count297
+\c@finalcolumnbadness=\count298
+\last@try=\dimen169
+\multicolovershoot=\dimen170
+\multicolundershoot=\dimen171
+\mult@nat@firstbox=\box99
+\colbreak@box=\box100
+\mc@col@check@num=\count299
+\g__mc_curr_col_int=\count300
+) (c:/texlive/2026/texmf-dist/tex/latex/tools/array.sty
+Package: array 2025/09/25 v2.6n Tabular extension package (FMi)
+\col@sep=\dimen172
+\ar@mcellbox=\box101
+\extrarowheight=\dimen173
+\NC@list=\toks23
+\extratabsurround=\skip57
+\backup@length=\skip58
+\ar@cellbox=\box102
+) (c:/texlive/2026/texmf-dist/tex/latex/tools/tabularx.sty
+Package: tabularx 2023/12/11 v2.12a `tabularx' package (DPC)
+\TX@col@width=\dimen174
+\TX@old@table=\dimen175
+\TX@old@col=\dimen176
+\TX@target=\dimen177
+\TX@delta=\dimen178
+\TX@cols=\count301
+\TX@ftn=\toks24
+) (c:/texlive/2026/texmf-dist/tex/latex/psnfss/pifont.sty
+Package: pifont 2020/03/25 PSNFSS-v9.3 Pi font support (SPQR) 
+LaTeX Font Info:    Trying to load font information for U+pzd on input line 63.
+ (c:/texlive/2026/texmf-dist/tex/latex/psnfss/upzd.fd
+File: upzd.fd 2001/06/04 font definitions for U/pzd.
+)
+LaTeX Font Info:    Trying to load font information for U+psy on input line 64.
+ (c:/texlive/2026/texmf-dist/tex/latex/psnfss/upsy.fd
+File: upsy.fd 2001/06/04 font definitions for U/psy.
+)) (c:/texlive/2026/texmf-dist/tex/latex/tools/enumerate.sty
+Package: enumerate 2023/07/04 v3.00 enumerate extensions (DPC)
+\@enLab=\toks25
+) (c:/texlive/2026/texmf-dist/tex/latex/base/latexsym.sty
+Package: latexsym 1998/08/17 v2.2e Standard LaTeX package (lasy symbols)
+\symlasy=\mathgroup6
+LaTeX Font Info:    Overwriting symbol font `lasy' in version `bold'
+(Font)                  U/lasy/m/n --> U/lasy/b/n on input line 52.
+) (c:/texlive/2026/texmf-dist/tex/latex/base/ifthen.sty
+Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
+) (c:/texlive/2026/texmf-dist/tex/latex/base/report.cls
+Document Class: report 2025/01/22 v1.4n Standard LaTeX document class
+(c:/texlive/2026/texmf-dist/tex/latex/base/size12.clo
+File: size12.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count302
+\c@chapter=\count303
+\c@section=\count304
+\c@subsection=\count305
+\c@subsubsection=\count306
+\c@paragraph=\count307
+\c@subparagraph=\count308
+\c@figure=\count309
+\c@table=\count310
+\abovecaptionskip=\skip59
+\belowcaptionskip=\skip60
+\bibindent=\dimen179
+)
+*************************************************************
+** ADMU DISCS Thesis Class File, version 3.1, 10 Oct 2005
+** Originally Written by Felix Pozon Muga II 
+** Mathematics Department 
+** Ateneo de Manila University 
+** fmuga@ateneo.edu
+** With modifications by Andrei Coronel, Reena Estuar, 
+** JP Vergara and Eric Vidal 
+*************************************************************
+\bibindent=\dimen180
+\hour=\count311
+\minute=\count312
+\dow=\count313
+\leap=\count314
+\x=\count315
+\y=\count316
+\c@tbl=\count317
+\c@fig=\count318
+) (c:/texlive/2026/texmf-dist/tex/latex/multirow/multirow.sty
+Package: multirow 2024/11/12 v2.9 Span multiple rows of a table
+\multirow@colwidth=\skip61
+\multirow@cntb=\count319
+\multirow@dima=\skip62
+\bigstrutjot=\dimen181
+) (c:/texlive/2026/texmf-dist/tex/latex/fancyvrb/fancyvrb.sty
+Package: fancyvrb 2025/07/28 4.6 verbatim text (tvz,hv)
+\FV@CodeLineNo=\count320
+\FV@InFile=\read2
+\FV@TabBox=\box103
+\c@FancyVerbLine=\count321
+\FV@StepNumber=\count322
+\FV@OutFile=\write3
+) (c:/texlive/2026/texmf-dist/tex/latex/appendix/appendix.sty
+Package: appendix 2020/02/08 v1.2c extra appendix facilities
+\c@@pps=\count323
+\c@@ppsavesec=\count324
+\c@@ppsaveapp=\count325
+) (c:/texlive/2026/texmf-dist/tex/latex/caption/subcaption.sty
+Package: subcaption 2023/07/28 v1.6b Sub-captions (AR)
+ (c:/texlive/2026/texmf-dist/tex/latex/caption/caption.sty
+Package: caption 2023/08/05 v3.6o Customizing captions (AR)
+ (c:/texlive/2026/texmf-dist/tex/latex/caption/caption3.sty
+Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
+\caption@tempdima=\dimen182
+\captionmargin=\dimen183
+\caption@leftmargin=\dimen184
+\caption@rightmargin=\dimen185
+\caption@width=\dimen186
+\caption@indent=\dimen187
+\caption@parindent=\dimen188
+\caption@hangindent=\dimen189
+Package caption Info: Unknown document class (or package),
+(caption)             standard defaults will be used.
+Package caption Info: \@makecaption = \long macro:#1#2->\vskip \abovecaptionskip \sbox \@tempboxa {#1. #2}\ifdim \wd \@tempboxa >\hsize #1. #2\par \else \global \@minipagefalse \hb@xt@ \hsize {\hfil \box \@tempboxa \hfil }\fi \vskip \belowcaptionskip  on input line 1175.
+)
+
+Package caption Warning: Unknown document class (or package),
+(caption)                standard defaults will be used.
+See the caption package documentation for explanation.
+
+\c@caption@flags=\count326
+\c@continuedfloat=\count327
+)
+Package caption Info: New subtype `subfigure' on input line 238.
+\c@subfigure=\count328
+Package caption Info: New subtype `subtable' on input line 238.
+\c@subtable=\count329
+) (c:/texlive/2026/texmf-dist/tex/latex/graphics/lscape.sty
+Package: lscape 2020/05/28 v3.02 Landscape Pages (DPC)
+) (c:/texlive/2026/texmf-dist/tex/latex/adjustbox/adjustbox.sty
+Package: adjustbox 2025/02/26 v1.3c Adjusting TeX boxes (trim, clip, ...)
+ (c:/texlive/2026/texmf-dist/tex/latex/xkeyval/xkeyval.sty
+Package: xkeyval 2025/11/04 v2.10 package option processing (HA)
+ (c:/texlive/2026/texmf-dist/tex/generic/xkeyval/xkeyval.tex (c:/texlive/2026/texmf-dist/tex/generic/xkeyval/xkvutils.tex
+\XKV@toks=\toks26
+\XKV@tempa@toks=\toks27
+\XKV@tempb@toks=\toks28
+)
+\XKV@depth=\count330
+File: xkeyval.tex 2014/12/03 v2.7a key=value parser (HA)
+)) (c:/texlive/2026/texmf-dist/tex/latex/adjustbox/adjcalc.sty
+Package: adjcalc 2012/05/16 v1.1 Provides advanced setlength with multiple back-ends (calc, etex, pgfmath)
+) (c:/texlive/2026/texmf-dist/tex/latex/adjustbox/trimclip.sty
+Package: trimclip 2025/02/21 v1.2a Trim and clip general TeX material
+ (c:/texlive/2026/texmf-dist/tex/latex/collectbox/collectbox.sty
+Package: collectbox 2022/10/17 v0.4c Collect macro arguments as boxes
+\collectedbox=\box104
+)
+\tc@llx=\dimen190
+\tc@lly=\dimen191
+\tc@urx=\dimen192
+\tc@ury=\dimen193
+Package trimclip Info: Using driver 'tc-pdftex.def'.
+ (c:/texlive/2026/texmf-dist/tex/latex/adjustbox/tc-pdftex.def
+File: tc-pdftex.def 2025/02/26 v2.3 Clipping driver for pdftex
+))
+\adjbox@Width=\dimen194
+\adjbox@Height=\dimen195
+\adjbox@Depth=\dimen196
+\adjbox@Totalheight=\dimen197
+\adjbox@pwidth=\dimen198
+\adjbox@pheight=\dimen199
+\adjbox@pdepth=\dimen256
+\adjbox@ptotalheight=\dimen257
+ (c:/texlive/2026/texmf-dist/tex/latex/ifoddpage/ifoddpage.sty
+Package: ifoddpage 2022/10/18 v1.2 Conditionals for odd/even page detection
+\c@checkoddpage=\count331
+) (c:/texlive/2026/texmf-dist/tex/latex/varwidth/varwidth.sty
+Package: varwidth 2009/03/30 ver 0.92;  Variable-width minipages
+\@vwid@box=\box105
+\sift@deathcycles=\count332
+\@vwid@loff=\dimen258
+\@vwid@roff=\dimen259
+)
+==> First Aid for varwidth.sty applied!
+) (c:/texlive/2026/texmf-dist/tex/latex/tools/longtable.sty
+Package: longtable 2025-10-13 v4.24 Multi-page Table package (DPC)
+\LTleft=\skip63
+\LTright=\skip64
+\LTpre=\skip65
+\LTpost=\skip66
+\LTchunksize=\count333
+\LTcapwidth=\dimen260
+\LT@head=\box106
+\LT@firsthead=\box107
+\LT@foot=\box108
+\LT@lastfoot=\box109
+\LT@gbox=\box110
+\LT@cols=\count334
+\LT@rows=\count335
+\c@LT@tables=\count336
+\c@LT@chunks=\count337
+\LT@p@ftn=\toks29
+) (c:/texlive/2026/texmf-dist/tex/latex/url/url.sty
+\Urlmuskip=\muskip18
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+) (c:/texlive/2026/texmf-dist/tex/latex/tocloft/tocloft.sty
+Package: tocloft 2017/08/31 v2.3i parameterised ToC, etc., typesetting
+Package tocloft Info: The document has chapter divisions on input line 51.
+\cftparskip=\skip67
+\cftbeforetoctitleskip=\skip68
+\cftaftertoctitleskip=\skip69
+\cftbeforepartskip=\skip70
+\cftpartnumwidth=\skip71
+\cftpartindent=\skip72
+\cftbeforechapskip=\skip73
+\cftchapindent=\skip74
+\cftchapnumwidth=\skip75
+\cftbeforesecskip=\skip76
+\cftsecindent=\skip77
+\cftsecnumwidth=\skip78
+\cftbeforesubsecskip=\skip79
+\cftsubsecindent=\skip80
+\cftsubsecnumwidth=\skip81
+\cftbeforesubsubsecskip=\skip82
+\cftsubsubsecindent=\skip83
+\cftsubsubsecnumwidth=\skip84
+\cftbeforeparaskip=\skip85
+\cftparaindent=\skip86
+\cftparanumwidth=\skip87
+\cftbeforesubparaskip=\skip88
+\cftsubparaindent=\skip89
+\cftsubparanumwidth=\skip90
+\cftbeforeloftitleskip=\skip91
+\cftafterloftitleskip=\skip92
+\cftbeforefigskip=\skip93
+\cftfigindent=\skip94
+\cftfignumwidth=\skip95
+\c@lofdepth=\count338
+\c@lotdepth=\count339
+\cftbeforelottitleskip=\skip96
+\cftafterlottitleskip=\skip97
+\cftbeforetabskip=\skip98
+\cfttabindent=\skip99
+\cfttabnumwidth=\skip100
+) (c:/texlive/2026/texmf-dist/tex/latex/float/float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count340
+\float@exts=\toks30
+\float@box=\box111
+\@float@everytoks=\toks31
+\@floatcapt=\box112
+) (c:/texlive/2026/texmf-dist/tex/latex/changepage/changepage.sty
+Package: changepage 2009/10/20 v1.0c check page and change page layout
+\c@cp@cntr=\count341
+\cp@tempcnt=\count342
+LaTeX Info: Redefining \checkoddpage on input line 59.
+)
+LaTeX Font Info:    Trying to load font information for OT1+pnc on input line 97.
+ (c:/texlive/2026/texmf-dist/tex/latex/psnfss/ot1pnc.fd
+File: ot1pnc.fd 2001/06/04 font definitions for OT1/pnc.
+) (c:/texlive/2026/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
+File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count343
+) (./FinalManuscript.aux)
+\openout1 = `FinalManuscript.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 97.
+LaTeX Font Info:    ... okay on input line 97.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 97.
+LaTeX Font Info:    ... okay on input line 97.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 97.
+LaTeX Font Info:    ... okay on input line 97.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 97.
+LaTeX Font Info:    ... okay on input line 97.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 97.
+LaTeX Font Info:    ... okay on input line 97.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 97.
+LaTeX Font Info:    ... okay on input line 97.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 97.
+LaTeX Font Info:    ... okay on input line 97.
+ (c:/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count344
+\scratchdimen=\dimen261
+\scratchbox=\box113
+\nofMPsegments=\count345
+\nofMParguments=\count346
+\everyMPshowfont=\toks32
+\MPscratchCnt=\count347
+\MPscratchDim=\dimen262
+\MPnumerator=\count348
+\makeMPintoPDFobject=\count349
+\everyMPtoPDFconversion=\toks33
+) (c:/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
+ (c:/texlive/2026/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
+))
+Package caption Info: Begin \AtBeginDocument code.
+Package caption Info: changepage package is loaded.
+\caption@adjustwidth@hsize=\dimen263
+\caption@adjustwidth@linewidth=\dimen264
+Package caption Info: float package is loaded.
+Package caption Info: longtable package is loaded.
+ (c:/texlive/2026/texmf-dist/tex/latex/caption/ltcaption.sty
+Package: ltcaption 2021/01/08 v1.4c longtable captions (AR)
+)
+Package caption Info: End \AtBeginDocument code.
+ [1
+
+{c:/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{c:/texlive/2026/texmf-dist/fonts/enc/dvips/base/8r.enc}]
+LaTeX Font Info:    Trying to load font information for U+msa on input line 112.
+ (c:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 112.
+ (c:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
+LaTeX Font Info:    Trying to load font information for U+lasy on input line 112.
+ (c:/texlive/2026/texmf-dist/tex/latex/base/ulasy.fd
+File: ulasy.fd 1998/08/17 v2.2e LaTeX symbol font definitions
+) [2] [3] (./00_abstract.tex [4]) (./00_acknowledgements.tex) (./FinalManuscript.toc [5
+
+] [6] [7] [8])
+\tf@toc=\write4
+\openout4 = `FinalManuscript.toc'.
+
+ (./01_introduction_00.tex [9]
+Chapter 1.
+(./01_introduction_01contextofstudy.tex [1
+
+]
+Overfull \hbox (19.72946pt too wide) in paragraph at lines 16--17
+\OT1/pnc/m/n/12 en-vi-ron-men-tal stim-uli|such as store lay-out and mer-chan-dise dis-play|consistently
+ []
+
+[2]) (./01_introduction_02researchquestions.tex [3]
+Overfull \hbox (1.0093pt too wide) in paragraph at lines 17--19
+[]\OT1/pnc/m/n/12 How do de-sign de-ci-sions in the tex-ture map-ping and level cre-ation pipelines
+ []
+
+[4]) (./01_introduction_03objectives.tex [5]) (./01_introduction_05scopeandlimitations.tex) (./01_introduction_04significanceofstudy.tex [6]) [7]) (./02_relatedliterature.tex [8]
+Chapter 2.
+
+Overfull \hbox (0.5322pt too wide) in paragraph at lines 4--5
+\OT1/pnc/m/n/12 sumer's mind-set and decision-making in se-lect-ing prod-ucts, and there-fore should
+ []
+
+[9
+
+]
+Overfull \hbox (5.50026pt too wide) in paragraph at lines 17--18
+[]\OT1/pnc/m/n/12 The Philip-pine re-tail land-scape is fur-ther char-ac-ter-ized by \small-lot sales"
+ []
+
+[10] [11] [12] [13] [14] [15] [16] [17] [18] [19]
+Underfull \hbox (badness 10000) in paragraph at lines 75--75
+[]|\OT1/pnc/b/n/10.95 RELEX So-lu-
+ []
+
+
+Overfull \hbox (33.94717pt too wide) in alignment at lines 72--77
+ [] [] [] [] [] 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 79--79
+[]|\OT1/pnc/b/n/10.95 RELEX So-lu-
+ []
+
+
+Overfull \hbox (33.94717pt too wide) in alignment at lines 77--81
+ [] [] [] [] [] 
+ []
+
+
+Overfull \hbox (33.94717pt too wide) in alignment at lines 81--85
+ [] [] [] [] [] 
+ []
+
+
+Overfull \hbox (33.94717pt too wide) in alignment at lines 85--87
+ [] [] [] [] [] 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 88--88
+[]|\OT1/pnc/m/n/10.95 AI In-te-gra-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 89--89
+[]|\OT1/pnc/m/n/10.95 Product
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 89--89
+\OT1/pnc/m/n/10.95 Place-ment
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 90--90
+[]|\OT1/pnc/m/n/10.95 Fixture Op-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 90--90
+[]|\OT1/pnc/m/n/10.95 Shelves, peg-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 90--90
+\OT1/pnc/m/n/10.95 boards, bins,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 90--90
+\OT1/pnc/m/n/10.95 rods, signs,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 90--90
+[]|\OT1/pnc/m/n/10.95 Shelves, peg-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 90--90
+\OT1/pnc/m/n/10.95 boards, freezer
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 90--90
+[]|\OT1/pnc/m/n/10.95 Gondolas,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 90--90
+\OT1/pnc/m/n/10.95 shelves, hooks,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 91--91
+[]|\OT1/pnc/m/n/10.95 VR
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 91--91
+[]|\OT1/pnc/m/n/10.95 Limited, via
+ []
+
+
+Underfull \hbox (badness 1661) in paragraph at lines 91--91
+\OT1/pnc/m/n/10.95 3DVR So-lu-tions
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 92--92
+[]|\OT1/pnc/m/n/10.95 Spreadsheet
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 93--93
+[]|\OT1/pnc/m/n/10.95 Drag and
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 94--94
+[]|\OT1/pnc/m/n/10.95 Existing
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 95--95
+[]|\OT1/pnc/m/n/10.95 Import Cus-
+ []
+
+
+Overfull \hbox (33.94717pt too wide) in alignment at lines 87--96
+ [] [] [] [] [] 
+ []
+
+
+ignored: Infinite glue shrinkage found in box being split [20] [21]
+Overfull \hbox (2.07127pt too wide) in paragraph at lines 101--102
+[]\OT1/pnc/m/n/12 First, the dom-i-nant soft-ware tools re-main ori-ented to-ward en-ter-prise busi-
+ []
+
+[22] [23] [24]
+Overfull \hbox (33.42152pt too wide) in paragraph at lines 128--129
+\OT1/pnc/m/n/12 Before dis-cussing the spe-cific data-processing meth-ods used by es-tab-lished planogram-
+ []
+
+[25]
+Overfull \hbox (9.75772pt too wide) in paragraph at lines 133--134
+\OT1/pnc/m/n/12 ined dif-fer-ent meth-ods used in two es-tab-lished planogram-ming soft-ware: BUZZ3D
+ []
+
+[26]
+LaTeX Font Info:    Trying to load font information for TS1+pnc on input line 136.
+ (c:/texlive/2026/texmf-dist/tex/latex/psnfss/ts1pnc.fd
+File: ts1pnc.fd 2001/06/04 font definitions for TS1/pnc.
+)
+Overfull \hbox (7.48972pt too wide) in paragraph at lines 139--140
+\OT1/pnc/m/n/12 shelv-ing sys-tem. In this sys-tem, the CSV file func-tions as a prod-uct database
+ []
+
+[27]
+Underfull \hbox (badness 10000) in paragraph at lines 154--154
+[]|\OT1/pnc/m/n/10.95 Product-
+ []
+
+
+Underfull \hbox (badness 1565) in paragraph at lines 156--157
+[]\OT1/pnc/m/n/10.95 High flex-i-bil-ity in man-ual
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 161--162
+[]\OT1/pnc/m/n/10.95 Time con-sum-ing for
+ []
+
+
+Underfull \hbox (badness 2261) in paragraph at lines 162--163
+[]\OT1/pnc/m/n/10.95 Prone to man-ual er-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 167--168
+[]\OT1/pnc/m/n/10.95 Consistent repli-ca-tion of
+ []
+
+
+Underfull \hbox (badness 1436) in paragraph at lines 170--171
+[]\OT1/pnc/m/n/10.95 Rigid lay-out. It re-
+ []
+
+
+Underfull \hbox (badness 1960) in paragraph at lines 170--171
+\OT1/pnc/m/n/10.95 quires users to have
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 170--171
+\OT1/pnc/m/n/10.95 prior knowl-edge of
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 171--172
+\OT1/pnc/m/n/10.95 out chang-ing the
+ []
+
+[28] [29] [30]
+Overfull \hbox (2.06677pt too wide) in paragraph at lines 191--192
+\OT1/pnc/m/n/12 Three-dimensional as-sets pro-duced in Blender can be-come polygon-dense or face-
+ []
+
+[31] [32] [33] [34]
+Overfull \hbox (0.25728pt too wide) in paragraph at lines 207--208
+[]\OT1/pnc/m/n/12 Lumen also uti-lizes Screen Trac-ing. In-stead of re-ly-ing on a Sur-face Cache,
+ []
+
+[35] [36] [37] [38]
+Overfull \hbox (1.03754pt too wide) in paragraph at lines 229--230
+[]\OT1/pnc/m/n/12 Across these stud-ies, a con-sis-tent pic-ture emerges: VR us-abil-ity is a multi-
+ []
+
+[39] [40] [41] [42]
+Overfull \hbox (9.61717pt too wide) in paragraph at lines 261--262
+[]\OT1/pnc/m/n/12 Each cat-e-gory has mul-ti-ple sub-cat-e-gories con-tain-ing sev-eral de-tailed guide-
+ []
+
+[43]
+Overfull \hbox (6.32884pt too wide) in paragraph at lines 268--269
+\OT1/pnc/m/n/12 us-ing an ex-ist-ing pro-gram, the Ware-house En-vi-ron-ment. The re-searcher recorded
+ []
+
+[44]) (./03_methodology.tex [45]
+Chapter 3.
+[46
+
+] [47] [48] [49] [50]
+<Figures/delmonte_sachet.png, id=194, 289.08pt x 513.92pt>
+File: Figures/delmonte_sachet.png Graphic file (type png)
+<use Figures/delmonte_sachet.png>
+Package pdftex.def Info: Figures/delmonte_sachet.png  used on input line 37.
+(pdftex.def)             Requested size: 154.35889pt x 274.41516pt.
+ [51 <./Figures/delmonte_sachet.png>]
+<Figures/detergent.png, id=198, 2055.68pt x 1156.32pt>
+File: Figures/detergent.png Graphic file (type png)
+<use Figures/detergent.png>
+Package pdftex.def Info: Figures/detergent.png  used on input line 47.
+(pdftex.def)             Requested size: 286.65881pt x 161.23087pt.
+<Figures/tide_sachet.png, id=199, 1061.9675pt x 570.13pt>
+File: Figures/tide_sachet.png Graphic file (type png)
+<use Figures/tide_sachet.png>
+Package pdftex.def Info: Figures/tide_sachet.png  used on input line 58.
+(pdftex.def)             Requested size: 220.50885pt x 118.38242pt.
+ [52 <./Figures/detergent.png>]
+<Figures/creamsilk_bottle.jpg, id=204, 1541.76pt x 2055.68pt>
+File: Figures/creamsilk_bottle.jpg Graphic file (type jpg)
+<use Figures/creamsilk_bottle.jpg>
+Package pdftex.def Info: Figures/creamsilk_bottle.jpg  used on input line 65.
+(pdftex.def)             Requested size: 220.50885pt x 294.00392pt.
+ [53 <./Figures/tide_sachet.png> <./Figures/creamsilk_bottle.jpg>]
+<Figures/32-vertex_cylinder.png, id=208, 1087.06125pt x 860.21375pt>
+File: Figures/32-vertex_cylinder.png Graphic file (type png)
+<use Figures/32-vertex_cylinder.png>
+Package pdftex.def Info: Figures/32-vertex_cylinder.png  used on input line 74.
+(pdftex.def)             Requested size: 299.88881pt x 237.30112pt.
+<Figures/toiletry_bottle_body.png, id=209, 1081.03876pt x 856.19875pt>
+File: Figures/toiletry_bottle_body.png Graphic file (type png)
+<use Figures/toiletry_bottle_body.png>
+Package pdftex.def Info: Figures/toiletry_bottle_body.png  used on input line 81.
+(pdftex.def)             Requested size: 299.88881pt x 237.51305pt.
+ [54 <./Figures/32-vertex_cylinder.png>]
+<Figures/bodycap.png, id=213, 1084.05pt x 854.19125pt>
+File: Figures/bodycap.png Graphic file (type png)
+<use Figures/bodycap.png>
+Package pdftex.def Info: Figures/bodycap.png  used on input line 90.
+(pdftex.def)             Requested size: 299.88881pt x 236.30446pt.
+ [55 <./Figures/toiletry_bottle_body.png>]
+<Figures/bottle_material.png, id=217, 1084.05pt x 856.19875pt>
+File: Figures/bottle_material.png Graphic file (type png)
+<use Figures/bottle_material.png>
+Package pdftex.def Info: Figures/bottle_material.png  used on input line 111.
+(pdftex.def)             Requested size: 299.88881pt x 236.85982pt.
+ [56 <./Figures/bodycap.png>] [57 <./Figures/bottle_material.png>]
+<Figures/added_image_texture.png, id=224, 1153.30875pt x 920.43875pt>
+File: Figures/added_image_texture.png Graphic file (type png)
+<use Figures/added_image_texture.png>
+Package pdftex.def Info: Figures/added_image_texture.png  used on input line 123.
+(pdftex.def)             Requested size: 299.88881pt x 239.33652pt.
+<Figures/before_alignment.png, id=225, 1094.0875pt x 817.0525pt>
+File: Figures/before_alignment.png Graphic file (type png)
+<use Figures/before_alignment.png>
+Package pdftex.def Info: Figures/before_alignment.png  used on input line 130.
+(pdftex.def)             Requested size: 299.88881pt x 223.94833pt.
+ [58 <./Figures/added_image_texture.png>]
+<Figures/after_alignment_with_uv_editing_tab.png, id=230, 1394.20876pt x 742.775pt>
+File: Figures/after_alignment_with_uv_editing_tab.png Graphic file (type png)
+<use Figures/after_alignment_with_uv_editing_tab.png>
+Package pdftex.def Info: Figures/after_alignment_with_uv_editing_tab.png  used on input line 137.
+(pdftex.def)             Requested size: 299.88881pt x 159.7615pt.
+<Figures/final_creamsilk_bottle.png, id=231, 770.88pt x 562.1pt>
+File: Figures/final_creamsilk_bottle.png Graphic file (type png)
+<use Figures/final_creamsilk_bottle.png>
+Package pdftex.def Info: Figures/final_creamsilk_bottle.png  used on input line 144.
+(pdftex.def)             Requested size: 299.88881pt x 218.66919pt.
+ [59 <./Figures/before_alignment.png> <./Figures/after_alignment_with_uv_editing_tab.png>] [60 <./Figures/final_creamsilk_bottle.png>]
+LaTeX Font Info:    Trying to load font information for OML+pnc on input line 154.
+ (c:/texlive/2026/texmf-dist/tex/latex/psnfss/omlpnc.fd
+File: omlpnc.fd 
+)
+LaTeX Font Info:    Font shape `OML/pnc/m/n' in size <12> not available
+(Font)              Font shape `OML/cmm/m/it' tried instead on input line 154.
+ [61]
+<Figures/blender_export_options.png, id=242, 1429.34pt x 854.19125pt>
+File: Figures/blender_export_options.png Graphic file (type png)
+<use Figures/blender_export_options.png>
+Package pdftex.def Info: Figures/blender_export_options.png  used on input line 170.
+(pdftex.def)             Requested size: 299.88881pt x 179.21602pt.
+ [62]
+<Figures/export_to_fbx_prompt.png, id=246, 1435.3625pt x 859.21pt>
+File: Figures/export_to_fbx_prompt.png Graphic file (type png)
+<use Figures/export_to_fbx_prompt.png>
+Package pdftex.def Info: Figures/export_to_fbx_prompt.png  used on input line 177.
+(pdftex.def)             Requested size: 299.88881pt x 179.50858pt.
+ [63 <./Figures/blender_export_options.png> <./Figures/export_to_fbx_prompt.png>] [64] [65]
+Overfull \hbox (3.66595pt too wide) in paragraph at lines 204--205
+[]\OT1/pnc/m/n/12 Dimensions: Each prod-uct was de-fined by spe-cific Width, Height, and Depth
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 219--219
+[]|\OT1/pnc/m/n/10.95 Glass-Top Chest
+ []
+
+
+Underfull \hbox (badness 1033) in paragraph at lines 219--219
+\OT1/pnc/m/n/10.95 par-ent slid-ing lids to rep-re-sent the stor-age of
+ []
+
+
+Underfull \hbox (badness 1242) in paragraph at lines 222--222
+[]|\OT1/pnc/m/n/10.95 This uti-lized metal peg-boards to fa-cil-i-tate the
+ []
+
+[66]
+<Figures/catalog_display_types.png, id=260, 813.0375pt x 1445.4pt>
+File: Figures/catalog_display_types.png Graphic file (type png)
+<use Figures/catalog_display_types.png>
+Package pdftex.def Info: Figures/catalog_display_types.png  used on input line 230.
+(pdftex.def)             Requested size: 308.71104pt x 548.81662pt.
+ [67] [68 <./Figures/catalog_display_types.png (PNG copy)>]
+<Figures/floorplan_aisle.jpg, id=267, 1445.4pt x 813.0375pt>
+File: Figures/floorplan_aisle.jpg Graphic file (type jpg)
+<use Figures/floorplan_aisle.jpg>
+Package pdftex.def Info: Figures/floorplan_aisle.jpg  used on input line 261.
+(pdftex.def)             Requested size: 485.12218pt x 272.881pt.
+
+Overfull \hbox (44.10446pt too wide) in paragraph at lines 261--262
+ [][] 
+ []
+
+[69] [70 <./Figures/floorplan_aisle.jpg>]
+<Figures/floorplan_positional.jpg, id=275, 1445.4pt x 813.0375pt>
+File: Figures/floorplan_positional.jpg Graphic file (type jpg)
+<use Figures/floorplan_positional.jpg>
+Package pdftex.def Info: Figures/floorplan_positional.jpg  used on input line 288.
+(pdftex.def)             Requested size: 485.12218pt x 272.881pt.
+
+Overfull \hbox (44.10446pt too wide) in paragraph at lines 288--289
+ [][] 
+ []
+
+[71]
+<Figures/shelf_tiers.jpg, id=279, 1445.4pt x 813.0375pt>
+File: Figures/shelf_tiers.jpg Graphic file (type jpg)
+<use Figures/shelf_tiers.jpg>
+Package pdftex.def Info: Figures/shelf_tiers.jpg  used on input line 312.
+(pdftex.def)             Requested size: 485.12218pt x 272.881pt.
+
+Overfull \hbox (44.10446pt too wide) in paragraph at lines 312--313
+ [][] 
+ []
+
+[72 <./Figures/floorplan_positional.jpg>] [73] [74 <./Figures/shelf_tiers.jpg>]
+<Figures/floorplan_basic.jpg, id=289, 1445.4pt x 813.0375pt>
+File: Figures/floorplan_basic.jpg Graphic file (type jpg)
+<use Figures/floorplan_basic.jpg>
+Package pdftex.def Info: Figures/floorplan_basic.jpg  used on input line 327.
+(pdftex.def)             Requested size: 485.12218pt x 272.881pt.
+
+Overfull \hbox (44.10446pt too wide) in paragraph at lines 327--328
+ [][] 
+ []
+
+[75]
+<Figures/endcap.png, id=293, 1541.76pt x 2055.68pt>
+File: Figures/endcap.png Graphic file (type png)
+<use Figures/endcap.png>
+Package pdftex.def Info: Figures/endcap.png  used on input line 336.
+(pdftex.def)             Requested size: 176.40439pt x 235.1906pt.
+ [76 <./Figures/floorplan_basic.jpg>]
+<Figures/different_zones.png, id=298, 1541.76pt x 2055.68pt>
+File: Figures/different_zones.png Graphic file (type png)
+<use Figures/different_zones.png>
+Package pdftex.def Info: Figures/different_zones.png  used on input line 343.
+(pdftex.def)             Requested size: 176.40439pt x 235.1906pt.
+<Figures/gondola.png, id=299, 1541.76pt x 2055.68pt>
+File: Figures/gondola.png Graphic file (type png)
+<use Figures/gondola.png>
+Package pdftex.def Info: Figures/gondola.png  used on input line 350.
+(pdftex.def)             Requested size: 176.40439pt x 235.1906pt.
+ [77 <./Figures/endcap.png> <./Figures/different_zones.png>] [78 <./Figures/gondola.png>]
+<Figures/csv_template.png, id=306, 1212.78094pt x 617.30624pt>
+File: Figures/csv_template.png Graphic file (type png)
+<use Figures/csv_template.png>
+Package pdftex.def Info: Figures/csv_template.png  used on input line 364.
+(pdftex.def)             Requested size: 441.01772pt x 224.4813pt.
+ [79]
+<Figures/csv_constraints.png, id=311, 523.9575pt x 614.295pt>
+File: Figures/csv_constraints.png Graphic file (type png)
+<use Figures/csv_constraints.png>
+Package pdftex.def Info: Figures/csv_constraints.png  used on input line 373.
+(pdftex.def)             Requested size: 299.88881pt x 351.60466pt.
+ [80 <./Figures/csv_template.png>] [81 <./Figures/csv_constraints.png>]
+<Figures/csv_export.png, id=320, 1639.12375pt x 988.69376pt>
+File: Figures/csv_export.png Graphic file (type png)
+<use Figures/csv_export.png>
+Package pdftex.def Info: Figures/csv_export.png  used on input line 382.
+(pdftex.def)             Requested size: 441.01772pt x 266.01553pt.
+ [82 <./Figures/csv_export.png>]
+Overfull \hbox (24.58823pt too wide) in paragraph at lines 393--394
+[]\OT1/pnc/m/n/12 Comfort and Data In-tegrity: In-stan-ta-neous move-ment elim-i-nates the vestibulo-
+ []
+
+[83] [84] [85] [86] [87]
+Overfull \hbox (1.51343pt too wide) in paragraph at lines 430--431
+\OT1/pnc/m/n/12 sub-scale was scored to iden-tify spe-cific func-tional strengths or de-fi-cien-cies within
+ []
+
+[88]) (./04_results.tex [89] [90]
+Chapter 4.
+) (./05_conclusions.tex [91
+
+]
+Chapter 5.
+) (./06_recommendations.tex [92
+
+]
+Chapter 6.
+) (./FinalManuscript.bbl [93
+
+] [94
+
+] [95]
+LaTeX Font Info:    Trying to load font information for OT1+pcr on input line 66.
+ (c:/texlive/2026/texmf-dist/tex/latex/psnfss/ot1pcr.fd
+File: ot1pcr.fd 2001/06/04 font definitions for OT1/pcr.
+) [96]
+Underfull \hbox (badness 10000) in paragraph at lines 90--93
+[]\OT1/pnc/m/n/12 Statista.  Ad-ver-tis-ing - world-wide.  $\OT1/pcr/m/n/12 https : / / www . statista .
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 90--93
+\OT1/pcr/m/n/12 com / outlook / amo / advertising / worldwide ? currency = USD #
+ []
+
+
+Underfull \hbox (badness 1371) in paragraph at lines 100--103
+\OT1/pnc/m/n/12 cost ban-ner blind-ness: Ads in-crease per-ceived work-load, hin-der vi-
+ []
+
+[97]
+Underfull \hbox (badness 10000) in paragraph at lines 120--123
+[]\OT1/pnc/m/n/12 Chetana HP.  What is re-tail ad-ver-tis-ing? types, ben-e-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 120--123
+\OT1/pnc/m/n/12 fits & ex-am-ples.  $\OT1/pcr/m/n/12 https : / / www . themediaant . com / blog /
+ []
+
+[98]
+Underfull \hbox (badness 10000) in paragraph at lines 150--153
+[]\OT1/pnc/m/n/12 HIVERY.  The evo-lu-tion of planogram ef-fi-ciency:
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 150--153
+\OT1/pnc/m/n/12 Adapt-ing to the dy-namic re-tail land-scape.  $\OT1/pcr/m/n/12 https :
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 150--153
+\OT1/pcr/m/n/12 / / www . hivery . com / resources / category / blog /
+ []
+
+
+Overfull \hbox (163.32861pt too wide) in paragraph at lines 150--153
+\OT1/pcr/m/n/12 the-[]evolution-[]of-[]planogram-[]efficiency-[]adapting-[]to-[]the-[]dynamic-[]retail-[]landscape/$\OT1/pnc/m/n/12 ,
+ []
+
+
+Underfull \hbox (badness 5288) in paragraph at lines 155--158
+[]\OT1/pnc/m/n/12 InContext.  Planogram op-ti-miza-tion: Val-i-date re-search and ex-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 155--158
+\OT1/pnc/m/n/12 e-cu-tion in 3D.  $\OT1/pcr/m/n/12 https : / / incontextsolutions . com / blog /
+ []
+
+
+Underfull \hbox (badness 2903) in paragraph at lines 160--163
+\OT1/pnc/m/n/12 jec-tions.  $\OT1/pcr/m/n/12 https : / / www . marketresearchintellect . com / product /
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 165--168
+[]\OT1/pnc/m/n/12 Blue Yon-der.  Ac-cel-er-ate per-for-mance with op-ti-mized spac-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 165--168
+\OT1/pnc/m/n/12 ing and planograms.  $\OT1/pcr/m/n/12 https : / / blueyonder . com / solutions /
+ []
+
+
+Underfull \hbox (badness 1939) in paragraph at lines 170--173
+[]\OT1/pnc/m/n/12 Blue Yon-der.  3DVR ``RVS'' re-tail vi-su-al-i-sa-tion suite -- 3D vir-tual
+ []
+
+[99]
+Underfull \hbox (badness 10000) in paragraph at lines 180--183
+[]\OT1/pnc/m/n/12 RELEX So-lu-tions.  Planogram soft-ware.  $\OT1/pcr/m/n/12 https : / / www .
+ []
+
+[100]
+Underfull \hbox (badness 1122) in paragraph at lines 210--213
+[]\OT1/pnc/m/n/12 Aysu Eren-soy, Anu-radha Math-rani, Alexan-der Schnack, and Nil-u-far
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 225--228
+\OT1/pcr/m/n/12 com / en / kb / planogramming / imports-[]planogramming /
+ []
+
+[101]
+Underfull \hbox (badness 10000) in paragraph at lines 235--238
+\OT1/pcr/m/n/12 org / manual / en / latest / modeling / meshes / uv / applying _ image .
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 240--243
+\OT1/pcr/m/n/12 org / manual / en / 2 . 81 / modeling / meshes / editing / retopology . htm$\OT1/pnc/m/n/12 ,
+ []
+
+
+Underfull \hbox (badness 1024) in paragraph at lines 245--248
+[]\OT1/pnc/m/n/12 Blender.  Dec-i-mate mod-i-fier. Blender 5.1 man-ual.  $\OT1/pcr/m/n/12 https : / / docs .
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 245--248
+\OT1/pcr/m/n/12 blender . org / manual / en / latest / modeling / modifiers / generate /
+ []
+
+
+Underfull \hbox (badness 7433) in paragraph at lines 255--258
+[]\OT1/pnc/m/n/12 Yash Ba-tra.  Why C++ still won't die: A look at its un-
+ []
+
+
+Underfull \hbox (badness 7613) in paragraph at lines 255--258
+\OT1/pnc/m/n/12 matched per-for-mance.  $\OT1/pcr/m/n/12 https : / / medium . com / @yashbatra11111 /
+ []
+
+
+Overfull \hbox (91.82864pt too wide) in paragraph at lines 255--258
+\OT1/pcr/m/n/12 why-[]c-[]still-[]wont-[]die-[]a-[]look-[]at-[]its-[]unmatched-[]performance-[]1028a161dc91$\OT1/pnc/m/n/12 ,
+ []
+
+[102]
+Underfull \hbox (badness 10000) in paragraph at lines 265--268
+[]\OT1/pnc/m/n/12 Epic Games.  Blueprints vi-sual script-ing.  $\OT1/pcr/m/n/12 https : / / dev .
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 265--268
+\OT1/pcr/m/n/12 epicgames . com / documentation / en-[]us / unreal-[]engine /
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 275--278
+\OT1/pcr/m/n/12 com / documentation / en-[]us / unreal-[]engine / unreal-[]engine-[]5 .
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 280--283
+[]\OT1/pnc/m/n/12 Epic Games.  Lu-men tech-ni-cal de-tails.  $\OT1/pcr/m/n/12 https : / / dev .
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 280--283
+\OT1/pcr/m/n/12 epicgames . com / documentation / en-[]us / unreal-[]engine /
+ []
+
+
+Underfull \hbox (badness 6592) in paragraph at lines 285--288
+[]\OT1/pnc/m/n/12 Epic Games.  Nanite vir-tu-al-ized ge-om-e-try overview.  $\OT1/pcr/m/n/12 https :
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 285--288
+\OT1/pcr/m/n/12 / / dev . epicgames . com / documentation / en-[]us / unreal-[]engine /
+ []
+
+[103] [104]
+Underfull \hbox (badness 1484) in paragraph at lines 336--339
+[]\OT1/pnc/m/n/12 Panagiotis Kour-te-sis, Si-mona Col-lina, Leonidas A. A. Doumas, and
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 341--344
+\OT1/pnc/m/n/12 proofing.  $\OT1/pcr/m/n/12 https : / / inairspace . com / blogs / learn-[]with-[]inair /
+ []
+
+
+Overfull \hbox (62.02866pt too wide) in paragraph at lines 341--344
+\OT1/pcr/m/n/12 vr-[]capable-[]gpu-[]buying-[]guide-[]performance-[]specs-[]and-[]future-[]proofing$\OT1/pnc/m/n/12 ,
+ []
+
+[105]
+Underfull \hbox (badness 3930) in paragraph at lines 351--354
+[]\OT1/pnc/m/n/12 Nikhil Mau-rya.  Dou-bling FPS in un-real en-gine: A scene op-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 351--354
+\OT1/pnc/m/n/12 ti-miza-tion case study.  $\OT1/pcr/m/n/12 https : / / medium . com / @GroundZer0 /
+ []
+
+
+Overfull \hbox (127.32863pt too wide) in paragraph at lines 351--354
+\OT1/pcr/m/n/12 doubling-[]fps-[]in-[]unreal-[]engine-[]a-[]scene-[]optimization-[]case-[]study-[]af8586568d2e$\OT1/pnc/m/n/12 ,
+ []
+
+
+Underfull \hbox (badness 2726) in paragraph at lines 356--360
+\OT1/pcr/m/n/12 vr-[]game-[]development-[]meta-[]quest-[]ue5-[]2026$\OT1/pnc/m/n/12 , March 2026.  Ac-
+ []
+
+[106]) (./08_appendices_a_introductionandsampleguidequestions.tex [107]
+Appendix A.
+) (./08_appendices_b_thesisformattingguidelines.tex [1
+
+]
+Appendix B.
+) (./08_appendices_method1query.tex) (./08_appendices_method2query.tex) [2
+
+] (./FinalManuscript.aux)
+ ***********
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+ ***********
+ ) 
+Here is how much of TeX's memory you used:
+ 7693 strings out of 467525
+ 131698 string characters out of 5423209
+ 535179 words of memory out of 5000000
+ 36395 multiletter control sequences out of 15000+600000
+ 646421 words of font info for 93 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 87i,14n,93p,1700b,514s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/urw/courier/ucrr8a.pfb><c:/texlive/2026/texmf-dist/fonts/type1/urw/ncntrsbk/uncb8a.pfb><c:/texlive/2026/texmf-dist/fonts/type1/urw/ncntrsbk/uncr8a.pfb><c:/texlive/2026/texmf-dist/fonts/type1/urw/ncntrsbk/uncri8a.pfb>
+Output written on FinalManuscript.pdf (118 pages, 28848469 bytes).
+PDF statistics:
+ 450 PDF objects out of 1000 (max. 8388607)
+ 285 compressed objects within 3 object streams
+ 0 named destinations out of 1000 (max. 500000)
+ 126 words of extra memory for PDF output out of 10000 (max. 10000000)
+

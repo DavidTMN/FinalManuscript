@@ -1,0 +1,159 @@
+\documentclass[oneside,12pt]{discsthesis}
+\makeatletter
+\renewcommand{\chapter}{
+  \setlength{\topmargin}{0.0in}
+  \setlength{\baselineskip}{30pt}
+  \clearpage
+  \ifnum\@appendix=1
+     \renewcommand{\@chapapp}{\appendixname}%
+     \renewcommand{\thechapter}{\Alph{chapter}}
+     \renewcommand{\@chaptertype}{\appendixname}
+  \else
+     \renewcommand{\@chaptertype}{\chaptername}
+  \fi
+  \thispagestyle{empty}%
+  \global\@topnum\z@
+  \@afterindentfalse
+  \secdef\@chapter\@schapter
+}
+\makeatother
+\usepackage{graphicx}
+\usepackage{multirow}
+\usepackage{fancyvrb}
+\usepackage{tabularx}
+\usepackage[titletoc]{appendix} 
+\usepackage{subcaption}
+\usepackage{amsmath}
+%\usepackage{rotating}
+%\usepackage{pdfpages}
+\usepackage{lscape}
+\usepackage{adjustbox}
+\usepackage{longtable}
+\usepackage{url}
+\usepackage{tocloft}
+\usepackage{float}   
+\usepackage{amssymb}
+\usepackage{changepage}
+
+\title{FinalManuscript_DISCS_UG}
+\author{acalab.imagegroup }
+\date{April 3, 2026}
+
+% \ThesisAuthor 
+\ThesisAuthor{Kiann Emanuel C. Munsayac, David Dylan Tormon, and Janelle Chloe Francisco}
+
+% \ThesisAuthorBlock = used only on the title page (each name on its own line)
+\makeatletter
+\newcommand{\ThesisAuthorBlock}{%
+  Kiann Emanuel C. Munsayac \\
+  David Dylan Tormon \\
+  Janelle Chloe Francisco%
+}
+
+% Patch the title page to use \ThesisAuthorBlock instead of \@ThesisAuthor
+\renewcommand{\ThesisTitlePage}{%
+  \pagestyle{empty}
+  \begin{center}
+    \textbf{\@ThesisTitle}
+
+    \vspace{1cm}
+
+    A Thesis
+
+    Presented to the
+
+    Department of Information Systems
+
+    and Computer Science
+
+    Ateneo de Manila University
+
+    \vspace{1cm}
+
+    In Partial Fulfillment
+
+    of the Requirements for the Degree of
+
+    Bachelor of Science in Computer Science
+
+    \vspace{1cm}
+
+    by
+
+    \textbf{\ThesisAuthorBlock}
+
+    \@ThesisDefenseYear
+  \end{center}
+  \newpage
+}
+\makeatother
+
+%Table of Contents Formatting
+\setcounter{tocdepth}{2}
+\cftsetindents{subsection}{2.5em}{3.5em}
+\cftsetindents{subsubsection}{5em}{5em}
+\tocloftpagestyle{headings}
+
+\begin{document}
+
+\ThesisTitle{SCENARIO-BASED VIRTUAL REALITY APPLICATION OF FILIPINO SUPERMARKETS}
+\ThesisArea{Computer Science}
+\ThesisDefenseYear{2026}
+\DefenseDate{2026}
+%\ThesisGrade{Excellent}
+ 
+\DepartmentHead{Department Head}
+\SchoolHead{School Head}
+\ThesisAdviser{Advisor}
+\FirstPanelMember{Panel 1}
+\SecondPanelMember{Panel 2}
+\ThirdPanelMember{Panel 3}
+
+\ThesisStyle{MS}{Final}{-10pt}{15pt}
+
+%% Choices for the 1st argument: MS, PhD
+%% Choices for the 2nd argument: Final, FinalWithCorner, Draft
+
+%\FrontMatter
+%\input{acknowledgments}
+\input{00_abstract}
+\input{00_acknowledgements}
+\tableofcontents
+%\listoffigures
+%\listoftables
+
+%\MainMatter
+%\input{00_abstract}
+
+\input{01_introduction_00}
+\input{02_relatedliterature}
+\input{03_methodology}
+\input{04_results}
+%\input{04_results_pub}
+%\input{04_results_unpub}
+\input{05_conclusions}
+\input{06_recommendations}
+%\input{08_appendices_b_thesisformattingguidelines}
+
+% BIBLIOGRAPHY
+%\bibliographystyle{abbrv}
+\bibliographystyle{unsrt}
+\bibliography{sigproc}
+%\input{09_references}
+% \BackMatter
+
+%\bibliography{Proposal_Manuscript}
+\addappheadtotoc
+\begin{appendices}
+%\chapter{Geolocation Query Visualization}
+\input{08_appendices_a_introductionandsampleguidequestions}
+%\chapter{THESIS FORMATTING GUIDELINES}
+\input{08_appendices_b_thesisformattingguidelines}
+
+\input{08_appendices_method1query}
+\input{08_appendices_method2query}
+
+\end{appendices}
+
+
+\end{document}
