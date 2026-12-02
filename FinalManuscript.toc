@@ -51,32 +51,37 @@
 \contentsline {section}{\numberline {3.2}Asset Development}{50}{}%
 \contentsline {subsection}{\numberline {3.2.1}Product Selection and Specifications}{50}{}%
 \contentsline {subsection}{\numberline {3.2.2}3D Modeling Workflow}{52}{}%
-\contentsline {subsection}{\numberline {3.2.3}2D-to-3D Texture Mapping}{57}{}%
-\contentsline {subsection}{\numberline {3.2.4}Technical Constraints}{60}{}%
-\contentsline {section}{\numberline {3.3}Unreal Engine Pipelines}{62}{}%
-\contentsline {subsection}{\numberline {3.3.1}Import and Conversion Protocol}{62}{}%
-\contentsline {subsection}{\numberline {3.3.2}Texture Mapping Interface}{64}{}%
-\contentsline {section}{\numberline {3.4}Level Design and Environmental Logic }{65}{}%
-\contentsline {subsection}{\numberline {3.4.1}Core Objects and Definitions}{66}{}%
-\contentsline {subsubsection}{Products}{66}{}%
-\contentsline {subsubsection}{Display Types}{66}{}%
-\contentsline {subsubsection}{Display Zones}{69}{}%
-\contentsline {subsubsection}{Shelf Tiers}{72}{}%
-\contentsline {subsection}{\numberline {3.4.2}Level Structure and Rationale}{75}{}%
-\contentsline {subsection}{\numberline {3.4.3}Automated Shelf Population}{79}{}%
-\contentsline {subsection}{\numberline {3.4.4}User Parameters, Locomotion and Control}{82}{}%
-\contentsline {section}{\numberline {3.5}Gaze Behavior Tracking}{84}{}%
-\contentsline {subsection}{\numberline {3.5.1}Gaze Behavior Setup}{84}{}%
-\contentsline {subsection}{\numberline {3.5.2}Metrics Collected}{85}{}%
-\contentsline {subsection}{\numberline {3.5.3}Data Collection Protocol}{86}{}%
-\contentsline {section}{\numberline {3.6}Usability Evaluation}{87}{}%
-\contentsline {subsection}{\numberline {3.6.1}Instruments Used}{87}{}%
-\contentsline {subsection}{\numberline {3.6.2}Participant Selection and Procedure}{88}{}%
-\contentsline {subsection}{\numberline {3.6.3}Data Analysis Approach}{88}{}%
-\contentsline {chapter}{\hspace *{30pt}\numberline {IV} RESULTS AND DISCUSSION}{91}{}%
-\contentsline {chapter}{\hspace *{30pt}\numberline {V} CONCLUSIONS}{92}{}%
-\contentsline {chapter}{\hspace *{30pt}\numberline {VI} RECOMMENDATIONS}{93}{}%
-\contentsline {chapter}{\MakeUppercase []{Bibliography}}{94}{}%
-\contentsline {chapter}{Appendices}{107}{}%
+\contentsline {subsection}{\numberline {3.2.3}2D-to-3D Texture Mapping}{60}{}%
+\contentsline {subsection}{\numberline {3.2.4}Technical Constraints}{65}{}%
+\contentsline {section}{\numberline {3.3}Unreal Engine Pipelines}{67}{}%
+\contentsline {subsection}{\numberline {3.3.1}Import and Conversion Protocol}{67}{}%
+\contentsline {subsection}{\numberline {3.3.2}Texture Mapping Interface}{69}{}%
+\contentsline {section}{\numberline {3.4}Level Design and Environmental Logic }{70}{}%
+\contentsline {subsection}{\numberline {3.4.1}Core Objects and Definitions}{71}{}%
+\contentsline {subsubsection}{Products}{71}{}%
+\contentsline {subsubsection}{Display Types}{71}{}%
+\contentsline {subsubsection}{Display Zones}{74}{}%
+\contentsline {subsubsection}{Shelf Tiers}{77}{}%
+\contentsline {subsection}{\numberline {3.4.2}Level Structure and Rationale}{80}{}%
+\contentsline {subsection}{\numberline {3.4.3}Automated Shelf Population}{84}{}%
+\contentsline {subsection}{\numberline {3.4.4}Instancing Strategy}{86}{}%
+\contentsline {subsection}{\numberline {3.4.5}Shelf Fixtures and In-Game Editing}{87}{}%
+\contentsline {paragraph}{Shelf Fixtures}{87}{}%
+\contentsline {paragraph}{Shelf Editor}{87}{}%
+\contentsline {paragraph}{Resulting Composition}{87}{}%
+\contentsline {subsection}{\numberline {3.4.6}User Parameters, Locomotion and Control}{88}{}%
+\contentsline {section}{\numberline {3.5}Gaze Behavior Tracking}{89}{}%
+\contentsline {subsection}{\numberline {3.5.1}Gaze Behavior Setup}{89}{}%
+\contentsline {subsection}{\numberline {3.5.2}Metrics Collected}{90}{}%
+\contentsline {subsection}{\numberline {3.5.3}Data Collection Protocol}{91}{}%
+\contentsline {section}{\numberline {3.6}Usability Evaluation}{92}{}%
+\contentsline {subsection}{\numberline {3.6.1}Instruments Used}{92}{}%
+\contentsline {subsection}{\numberline {3.6.2}Participant Selection and Procedure}{93}{}%
+\contentsline {subsection}{\numberline {3.6.3}Data Analysis Approach}{94}{}%
+\contentsline {chapter}{\hspace *{30pt}\numberline {IV} RESULTS AND DISCUSSION}{96}{}%
+\contentsline {chapter}{\hspace *{30pt}\numberline {V} CONCLUSIONS}{97}{}%
+\contentsline {chapter}{\hspace *{30pt}\numberline {VI} RECOMMENDATIONS}{98}{}%
+\contentsline {chapter}{\MakeUppercase []{Bibliography}}{99}{}%
+\contentsline {chapter}{Appendices}{112}{}%
 \contentsline {chapter}{Appendix \hspace *{30pt}\numberline {I} Sample Appendix One}{1}{}%
 \contentsline {chapter}{Appendix \hspace *{30pt}\numberline {II} Sample Appendix Two}{2}{}%

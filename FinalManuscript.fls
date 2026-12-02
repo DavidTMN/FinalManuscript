@@ -270,46 +270,106 @@ INPUT ./Figures/creamsilk_bottle.jpg
 INPUT ./Figures/creamsilk_bottle.jpg
 INPUT ./Figures/creamsilk_bottle.jpg
 INPUT ./Figures/creamsilk_bottle.jpg
-INPUT ./Figures/32-vertex_cylinder.png
-INPUT ./Figures/32-vertex_cylinder.png
-INPUT ./Figures/32-vertex_cylinder.png
-INPUT ./Figures/32-vertex_cylinder.png
-INPUT ./Figures/32-vertex_cylinder.png
-INPUT ./Figures/toiletry_bottle_body.png
-INPUT ./Figures/toiletry_bottle_body.png
-INPUT ./Figures/toiletry_bottle_body.png
-INPUT ./Figures/toiletry_bottle_body.png
-INPUT ./Figures/toiletry_bottle_body.png
-INPUT ./Figures/bodycap.png
-INPUT ./Figures/bodycap.png
-INPUT ./Figures/bodycap.png
-INPUT ./Figures/bodycap.png
-INPUT ./Figures/bodycap.png
-INPUT ./Figures/bottle_material.png
-INPUT ./Figures/bottle_material.png
-INPUT ./Figures/bottle_material.png
-INPUT ./Figures/bottle_material.png
-INPUT ./Figures/bottle_material.png
-INPUT ./Figures/added_image_texture.png
-INPUT ./Figures/added_image_texture.png
-INPUT ./Figures/added_image_texture.png
-INPUT ./Figures/added_image_texture.png
-INPUT ./Figures/added_image_texture.png
-INPUT ./Figures/before_alignment.png
-INPUT ./Figures/before_alignment.png
-INPUT ./Figures/before_alignment.png
-INPUT ./Figures/before_alignment.png
-INPUT ./Figures/before_alignment.png
-INPUT ./Figures/after_alignment_with_uv_editing_tab.png
-INPUT ./Figures/after_alignment_with_uv_editing_tab.png
-INPUT ./Figures/after_alignment_with_uv_editing_tab.png
-INPUT ./Figures/after_alignment_with_uv_editing_tab.png
-INPUT ./Figures/after_alignment_with_uv_editing_tab.png
-INPUT ./Figures/final_creamsilk_bottle.png
-INPUT ./Figures/final_creamsilk_bottle.png
-INPUT ./Figures/final_creamsilk_bottle.png
-INPUT ./Figures/final_creamsilk_bottle.png
-INPUT ./Figures/final_creamsilk_bottle.png
+INPUT ./Figures/bottle base.png
+INPUT ./Figures/bottle base.png
+INPUT ./Figures/bottle base.png
+INPUT ./Figures/bottle base.png
+INPUT ./Figures/bottle base.png
+INPUT ./Figures/bottle bottom.png
+INPUT ./Figures/bottle bottom.png
+INPUT ./Figures/bottle bottom.png
+INPUT ./Figures/bottle bottom.png
+INPUT ./Figures/bottle bottom.png
+INPUT ./Figures/bottle lower.png
+INPUT ./Figures/bottle lower.png
+INPUT ./Figures/bottle lower.png
+INPUT ./Figures/bottle lower.png
+INPUT ./Figures/bottle lower.png
+INPUT ./Figures/bottle.png
+INPUT ./Figures/bottle.png
+INPUT ./Figures/bottle.png
+INPUT ./Figures/bottle.png
+INPUT ./Figures/bottle.png
+INPUT ./Figures/bottle cap.png
+INPUT ./Figures/bottle cap.png
+INPUT ./Figures/bottle cap.png
+INPUT ./Figures/bottle cap.png
+INPUT ./Figures/bottle cap.png
+INPUT ./Figures/bottle final.png
+INPUT ./Figures/bottle final.png
+INPUT ./Figures/bottle final.png
+INPUT ./Figures/bottle final.png
+INPUT ./Figures/bottle final.png
+INPUT ./Figures/yogurt base.png
+INPUT ./Figures/yogurt base.png
+INPUT ./Figures/yogurt base.png
+INPUT ./Figures/yogurt base.png
+INPUT ./Figures/yogurt base.png
+INPUT ./Figures/yogurt bevel.png
+INPUT ./Figures/yogurt bevel.png
+INPUT ./Figures/yogurt bevel.png
+INPUT ./Figures/yogurt bevel.png
+INPUT ./Figures/yogurt bevel.png
+INPUT ./Figures/yogurt cup.png
+INPUT ./Figures/yogurt cup.png
+INPUT ./Figures/yogurt cup.png
+INPUT ./Figures/yogurt cup.png
+INPUT ./Figures/yogurt cup.png
+INPUT ./Figures/shelf no grate.png
+INPUT ./Figures/shelf no grate.png
+INPUT ./Figures/shelf no grate.png
+INPUT ./Figures/shelf no grate.png
+INPUT ./Figures/shelf no grate.png
+INPUT ./Figures/shelf final.png
+INPUT ./Figures/shelf final.png
+INPUT ./Figures/shelf final.png
+INPUT ./Figures/shelf final.png
+INPUT ./Figures/shelf final.png
+INPUT ./Figures/marking seam bottle.png
+INPUT ./Figures/marking seam bottle.png
+INPUT ./Figures/marking seam bottle.png
+INPUT ./Figures/marking seam bottle.png
+INPUT ./Figures/marking seam bottle.png
+INPUT ./Figures/marked seam bottle.png
+INPUT ./Figures/marked seam bottle.png
+INPUT ./Figures/marked seam bottle.png
+INPUT ./Figures/marked seam bottle.png
+INPUT ./Figures/marked seam bottle.png
+INPUT ./Figures/all seams marked.png
+INPUT ./Figures/all seams marked.png
+INPUT ./Figures/all seams marked.png
+INPUT ./Figures/all seams marked.png
+INPUT ./Figures/all seams marked.png
+INPUT ./Figures/angle based unwrap.png
+INPUT ./Figures/angle based unwrap.png
+INPUT ./Figures/angle based unwrap.png
+INPUT ./Figures/angle based unwrap.png
+INPUT ./Figures/angle based unwrap.png
+INPUT ./Figures/uv export.png
+INPUT ./Figures/uv export.png
+INPUT ./Figures/uv export.png
+INPUT ./Figures/uv export.png
+INPUT ./Figures/uv export.png
+INPUT ./Figures/uv unlabelled.png
+INPUT ./Figures/uv unlabelled.png
+INPUT ./Figures/uv unlabelled.png
+INPUT ./Figures/uv unlabelled.png
+INPUT ./Figures/uv unlabelled.png
+INPUT ./Figures/material grate.png
+INPUT ./Figures/material grate.png
+INPUT ./Figures/material grate.png
+INPUT ./Figures/material grate.png
+INPUT ./Figures/material grate.png
+INPUT ./Figures/material else.png
+INPUT ./Figures/material else.png
+INPUT ./Figures/material else.png
+INPUT ./Figures/material else.png
+INPUT ./Figures/material else.png
+INPUT ./Figures/material red.png
+INPUT ./Figures/material red.png
+INPUT ./Figures/material red.png
+INPUT ./Figures/material red.png
+INPUT ./Figures/material red.png
 INPUT c:/texlive/2026/texmf-dist/tex/latex/psnfss/omlpnc.fd
 INPUT c:/texlive/2026/texmf-dist/tex/latex/psnfss/omlpnc.fd
 INPUT c:/texlive/2026/texmf-dist/tex/latex/psnfss/omlpnc.fd
@@ -363,21 +423,6 @@ INPUT ./Figures/gondola.png
 INPUT ./Figures/gondola.png
 INPUT ./Figures/gondola.png
 INPUT ./Figures/gondola.png
-INPUT ./Figures/csv_template.png
-INPUT ./Figures/csv_template.png
-INPUT ./Figures/csv_template.png
-INPUT ./Figures/csv_template.png
-INPUT ./Figures/csv_template.png
-INPUT ./Figures/csv_constraints.png
-INPUT ./Figures/csv_constraints.png
-INPUT ./Figures/csv_constraints.png
-INPUT ./Figures/csv_constraints.png
-INPUT ./Figures/csv_constraints.png
-INPUT ./Figures/csv_export.png
-INPUT ./Figures/csv_export.png
-INPUT ./Figures/csv_export.png
-INPUT ./Figures/csv_export.png
-INPUT ./Figures/csv_export.png
 INPUT ./04_results.tex
 INPUT ./04_results.tex
 INPUT ./04_results.tex

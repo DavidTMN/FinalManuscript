@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.9.22)  22 SEP 2026 10:21
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.9.22)  2 DEC 2026 11:12
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -779,204 +779,232 @@ File: Figures/creamsilk_bottle.jpg Graphic file (type jpg)
 <use Figures/creamsilk_bottle.jpg>
 Package pdftex.def Info: Figures/creamsilk_bottle.jpg  used on input line 65.
 (pdftex.def)             Requested size: 220.50885pt x 294.00392pt.
+<Figures/bottle base.png, id=205, 513.92pt x 312.16624pt>
+File: Figures/bottle base.png Graphic file (type png)
+<use Figures/bottle base.png>
+Package pdftex.def Info: Figures/bottle base.png  used on input line 73.
+(pdftex.def)             Requested size: 220.50885pt x 133.94307pt.
  [53 <./Figures/tide_sachet.png> <./Figures/creamsilk_bottle.jpg>]
-<Figures/32-vertex_cylinder.png, id=208, 1087.06125pt x 860.21375pt>
-File: Figures/32-vertex_cylinder.png Graphic file (type png)
-<use Figures/32-vertex_cylinder.png>
-Package pdftex.def Info: Figures/32-vertex_cylinder.png  used on input line 74.
-(pdftex.def)             Requested size: 299.88881pt x 237.30112pt.
-<Figures/toiletry_bottle_body.png, id=209, 1081.03876pt x 856.19875pt>
-File: Figures/toiletry_bottle_body.png Graphic file (type png)
-<use Figures/toiletry_bottle_body.png>
-Package pdftex.def Info: Figures/toiletry_bottle_body.png  used on input line 81.
-(pdftex.def)             Requested size: 299.88881pt x 237.51305pt.
- [54 <./Figures/32-vertex_cylinder.png>]
-<Figures/bodycap.png, id=213, 1084.05pt x 854.19125pt>
-File: Figures/bodycap.png Graphic file (type png)
-<use Figures/bodycap.png>
-Package pdftex.def Info: Figures/bodycap.png  used on input line 90.
-(pdftex.def)             Requested size: 299.88881pt x 236.30446pt.
- [55 <./Figures/toiletry_bottle_body.png>]
-<Figures/bottle_material.png, id=217, 1084.05pt x 856.19875pt>
-File: Figures/bottle_material.png Graphic file (type png)
-<use Figures/bottle_material.png>
-Package pdftex.def Info: Figures/bottle_material.png  used on input line 111.
-(pdftex.def)             Requested size: 299.88881pt x 236.85982pt.
- [56 <./Figures/bodycap.png>] [57 <./Figures/bottle_material.png>]
-<Figures/added_image_texture.png, id=224, 1153.30875pt x 920.43875pt>
-File: Figures/added_image_texture.png Graphic file (type png)
-<use Figures/added_image_texture.png>
-Package pdftex.def Info: Figures/added_image_texture.png  used on input line 123.
-(pdftex.def)             Requested size: 299.88881pt x 239.33652pt.
-<Figures/before_alignment.png, id=225, 1094.0875pt x 817.0525pt>
-File: Figures/before_alignment.png Graphic file (type png)
-<use Figures/before_alignment.png>
-Package pdftex.def Info: Figures/before_alignment.png  used on input line 130.
-(pdftex.def)             Requested size: 299.88881pt x 223.94833pt.
- [58 <./Figures/added_image_texture.png>]
-<Figures/after_alignment_with_uv_editing_tab.png, id=230, 1394.20876pt x 742.775pt>
-File: Figures/after_alignment_with_uv_editing_tab.png Graphic file (type png)
-<use Figures/after_alignment_with_uv_editing_tab.png>
-Package pdftex.def Info: Figures/after_alignment_with_uv_editing_tab.png  used on input line 137.
-(pdftex.def)             Requested size: 299.88881pt x 159.7615pt.
-<Figures/final_creamsilk_bottle.png, id=231, 770.88pt x 562.1pt>
-File: Figures/final_creamsilk_bottle.png Graphic file (type png)
-<use Figures/final_creamsilk_bottle.png>
-Package pdftex.def Info: Figures/final_creamsilk_bottle.png  used on input line 144.
-(pdftex.def)             Requested size: 299.88881pt x 218.66919pt.
- [59 <./Figures/before_alignment.png> <./Figures/after_alignment_with_uv_editing_tab.png>] [60 <./Figures/final_creamsilk_bottle.png>]
-LaTeX Font Info:    Trying to load font information for OML+pnc on input line 154.
+<Figures/bottle bottom.png, id=210, 513.92pt x 303.1325pt>
+File: Figures/bottle bottom.png Graphic file (type png)
+<use Figures/bottle bottom.png>
+Package pdftex.def Info: Figures/bottle bottom.png  used on input line 80.
+(pdftex.def)             Requested size: 220.50885pt x 130.06691pt.
+<Figures/bottle lower.png, id=211, 513.92pt x 302.12875pt>
+File: Figures/bottle lower.png Graphic file (type png)
+<use Figures/bottle lower.png>
+Package pdftex.def Info: Figures/bottle lower.png  used on input line 89.
+(pdftex.def)             Requested size: 220.50885pt x 129.63622pt.
+ [54 <./Figures/bottle base.png> <./Figures/bottle bottom.png>]
+<Figures/bottle.png, id=217, 513.92pt x 303.1325pt>
+File: Figures/bottle.png Graphic file (type png)
+<use Figures/bottle.png>
+Package pdftex.def Info: Figures/bottle.png  used on input line 96.
+(pdftex.def)             Requested size: 220.50885pt x 130.06691pt.
+<Figures/bottle cap.png, id=218, 513.92pt x 303.1325pt>
+File: Figures/bottle cap.png Graphic file (type png)
+<use Figures/bottle cap.png>
+Package pdftex.def Info: Figures/bottle cap.png  used on input line 105.
+(pdftex.def)             Requested size: 220.50885pt x 130.06691pt.
+ [55 <./Figures/bottle lower.png> <./Figures/bottle.png>]
+<Figures/bottle final.png, id=224, 513.92pt x 304.13625pt>
+File: Figures/bottle final.png Graphic file (type png)
+<use Figures/bottle final.png>
+Package pdftex.def Info: Figures/bottle final.png  used on input line 112.
+(pdftex.def)             Requested size: 220.50885pt x 130.49759pt.
+<Figures/yogurt base.png, id=225, 513.92pt x 325.215pt>
+File: Figures/yogurt base.png Graphic file (type png)
+<use Figures/yogurt base.png>
+Package pdftex.def Info: Figures/yogurt base.png  used on input line 121.
+(pdftex.def)             Requested size: 220.50885pt x 139.54198pt.
+ [56 <./Figures/bottle cap.png> <./Figures/bottle final.png>]
+<Figures/yogurt bevel.png, id=231, 513.92pt x 328.22626pt>
+File: Figures/yogurt bevel.png Graphic file (type png)
+<use Figures/yogurt bevel.png>
+Package pdftex.def Info: Figures/yogurt bevel.png  used on input line 128.
+(pdftex.def)             Requested size: 220.50885pt x 140.83403pt.
+<Figures/yogurt cup.png, id=232, 513.92pt x 324.21124pt>
+File: Figures/yogurt cup.png Graphic file (type png)
+<use Figures/yogurt cup.png>
+Package pdftex.def Info: Figures/yogurt cup.png  used on input line 135.
+(pdftex.def)             Requested size: 220.50885pt x 139.11128pt.
+ [57 <./Figures/yogurt base.png> <./Figures/yogurt bevel.png>]
+<Figures/shelf no grate.png, id=238, 711.8595pt x 449.88075pt>
+File: Figures/shelf no grate.png Graphic file (type png)
+<use Figures/shelf no grate.png>
+Package pdftex.def Info: Figures/shelf no grate.png  used on input line 143.
+(pdftex.def)             Requested size: 220.50885pt x 139.35861pt.
+ [58 <./Figures/yogurt cup.png>]
+<Figures/shelf final.png, id=243, 711.8595pt x 449.88075pt>
+File: Figures/shelf final.png Graphic file (type png)
+<use Figures/shelf final.png>
+Package pdftex.def Info: Figures/shelf final.png  used on input line 152.
+(pdftex.def)             Requested size: 220.50885pt x 139.35861pt.
+ [59 <./Figures/shelf no grate.png> <./Figures/shelf final.png>]
+<Figures/marking seam bottle.png, id=249, 513.92pt x 347.2975pt>
+File: Figures/marking seam bottle.png Graphic file (type png)
+<use Figures/marking seam bottle.png>
+Package pdftex.def Info: Figures/marking seam bottle.png  used on input line 162.
+(pdftex.def)             Requested size: 132.30666pt x 89.41023pt.
+<Figures/marked seam bottle.png, id=250, 513.92pt x 341.275pt>
+File: Figures/marked seam bottle.png Graphic file (type png)
+<use Figures/marked seam bottle.png>
+Package pdftex.def Info: Figures/marked seam bottle.png  used on input line 169.
+(pdftex.def)             Requested size: 132.30666pt x 87.85976pt.
+<Figures/all seams marked.png, id=251, 513.92pt x 340.27126pt>
+File: Figures/all seams marked.png Graphic file (type png)
+<use Figures/all seams marked.png>
+Package pdftex.def Info: Figures/all seams marked.png  used on input line 178.
+(pdftex.def)             Requested size: 132.30666pt x 87.60135pt.
+ [60 <./Figures/marking seam bottle.png> <./Figures/marked seam bottle.png>]
+<Figures/angle based unwrap.png, id=257, 286.06876pt x 178.6675pt>
+File: Figures/angle based unwrap.png Graphic file (type png)
+<use Figures/angle based unwrap.png>
+Package pdftex.def Info: Figures/angle based unwrap.png  used on input line 187.
+(pdftex.def)             Requested size: 132.30666pt x 82.63515pt.
+<Figures/uv export.png, id=258, 423.5825pt x 513.92pt>
+File: Figures/uv export.png Graphic file (type png)
+<use Figures/uv export.png>
+Package pdftex.def Info: Figures/uv export.png  used on input line 196.
+(pdftex.def)             Requested size: 299.88881pt x 363.85847pt.
+ [61 <./Figures/all seams marked.png> <./Figures/angle based unwrap.png>]
+<Figures/uv unlabelled.png, id=264, 1027.84pt x 1027.84pt>
+File: Figures/uv unlabelled.png Graphic file (type png)
+<use Figures/uv unlabelled.png>
+Package pdftex.def Info: Figures/uv unlabelled.png  used on input line 203.
+(pdftex.def)             Requested size: 299.88881pt x 299.88525pt.
+ [62 <./Figures/uv export.png>]
+<Figures/material grate.png, id=269, 164.41425pt x 365.56575pt>
+File: Figures/material grate.png Graphic file (type png)
+<use Figures/material grate.png>
+Package pdftex.def Info: Figures/material grate.png  used on input line 212.
+(pdftex.def)             Requested size: 88.2022pt x 196.1196pt.
+ [63 <./Figures/uv unlabelled.png>]
+<Figures/material else.png, id=274, 164.41425pt x 364.9635pt>
+File: Figures/material else.png Graphic file (type png)
+<use Figures/material else.png>
+Package pdftex.def Info: Figures/material else.png  used on input line 219.
+(pdftex.def)             Requested size: 88.2022pt x 195.79651pt.
+<Figures/material red.png, id=275, 166.221pt x 365.56575pt>
+File: Figures/material red.png Graphic file (type png)
+<use Figures/material red.png>
+Package pdftex.def Info: Figures/material red.png  used on input line 226.
+(pdftex.def)             Requested size: 88.2022pt x 193.97762pt.
+ [64 <./Figures/material grate.png> <./Figures/material else.png>] [65 <./Figures/material red.png>]
+LaTeX Font Info:    Trying to load font information for OML+pnc on input line 236.
  (c:/texlive/2026/texmf-dist/tex/latex/psnfss/omlpnc.fd
 File: omlpnc.fd 
 )
 LaTeX Font Info:    Font shape `OML/pnc/m/n' in size <12> not available
-(Font)              Font shape `OML/cmm/m/it' tried instead on input line 154.
- [61]
-<Figures/blender_export_options.png, id=242, 1429.34pt x 854.19125pt>
+(Font)              Font shape `OML/cmm/m/it' tried instead on input line 236.
+ [66]
+<Figures/blender_export_options.png, id=290, 1429.34pt x 854.19125pt>
 File: Figures/blender_export_options.png Graphic file (type png)
 <use Figures/blender_export_options.png>
-Package pdftex.def Info: Figures/blender_export_options.png  used on input line 170.
+Package pdftex.def Info: Figures/blender_export_options.png  used on input line 252.
 (pdftex.def)             Requested size: 299.88881pt x 179.21602pt.
- [62]
-<Figures/export_to_fbx_prompt.png, id=246, 1435.3625pt x 859.21pt>
+ [67]
+<Figures/export_to_fbx_prompt.png, id=294, 1435.3625pt x 859.21pt>
 File: Figures/export_to_fbx_prompt.png Graphic file (type png)
 <use Figures/export_to_fbx_prompt.png>
-Package pdftex.def Info: Figures/export_to_fbx_prompt.png  used on input line 177.
+Package pdftex.def Info: Figures/export_to_fbx_prompt.png  used on input line 259.
 (pdftex.def)             Requested size: 299.88881pt x 179.50858pt.
- [63 <./Figures/blender_export_options.png> <./Figures/export_to_fbx_prompt.png>] [64] [65]
-Overfull \hbox (3.66595pt too wide) in paragraph at lines 204--205
+ [68 <./Figures/blender_export_options.png> <./Figures/export_to_fbx_prompt.png>] [69] [70]
+Overfull \hbox (3.66595pt too wide) in paragraph at lines 286--287
 []\OT1/pnc/m/n/12 Dimensions: Each prod-uct was de-fined by spe-cific Width, Height, and Depth
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 219--219
+Underfull \hbox (badness 10000) in paragraph at lines 301--301
 []|\OT1/pnc/m/n/10.95 Glass-Top Chest
  []
 
 
-Underfull \hbox (badness 1033) in paragraph at lines 219--219
+Underfull \hbox (badness 1033) in paragraph at lines 301--301
 \OT1/pnc/m/n/10.95 par-ent slid-ing lids to rep-re-sent the stor-age of
  []
 
 
-Underfull \hbox (badness 1242) in paragraph at lines 222--222
+Underfull \hbox (badness 1242) in paragraph at lines 304--304
 []|\OT1/pnc/m/n/10.95 This uti-lized metal peg-boards to fa-cil-i-tate the
  []
 
-[66]
-<Figures/catalog_display_types.png, id=260, 813.0375pt x 1445.4pt>
+[71]
+<Figures/catalog_display_types.png, id=308, 813.0375pt x 1445.4pt>
 File: Figures/catalog_display_types.png Graphic file (type png)
 <use Figures/catalog_display_types.png>
-Package pdftex.def Info: Figures/catalog_display_types.png  used on input line 230.
+Package pdftex.def Info: Figures/catalog_display_types.png  used on input line 312.
 (pdftex.def)             Requested size: 308.71104pt x 548.81662pt.
- [67] [68 <./Figures/catalog_display_types.png (PNG copy)>]
-<Figures/floorplan_aisle.jpg, id=267, 1445.4pt x 813.0375pt>
+ [72] [73 <./Figures/catalog_display_types.png (PNG copy)>]
+<Figures/floorplan_aisle.jpg, id=315, 1445.4pt x 813.0375pt>
 File: Figures/floorplan_aisle.jpg Graphic file (type jpg)
 <use Figures/floorplan_aisle.jpg>
-Package pdftex.def Info: Figures/floorplan_aisle.jpg  used on input line 261.
-(pdftex.def)             Requested size: 485.12218pt x 272.881pt.
-
-Overfull \hbox (44.10446pt too wide) in paragraph at lines 261--262
- [][] 
- []
-
-[69] [70 <./Figures/floorplan_aisle.jpg>]
-<Figures/floorplan_positional.jpg, id=275, 1445.4pt x 813.0375pt>
+Package pdftex.def Info: Figures/floorplan_aisle.jpg  used on input line 343.
+(pdftex.def)             Requested size: 396.91324pt x 223.25725pt.
+ [74] [75 <./Figures/floorplan_aisle.jpg>]
+<Figures/floorplan_positional.jpg, id=322, 1445.4pt x 813.0375pt>
 File: Figures/floorplan_positional.jpg Graphic file (type jpg)
 <use Figures/floorplan_positional.jpg>
-Package pdftex.def Info: Figures/floorplan_positional.jpg  used on input line 288.
-(pdftex.def)             Requested size: 485.12218pt x 272.881pt.
-
-Overfull \hbox (44.10446pt too wide) in paragraph at lines 288--289
- [][] 
- []
-
-[71]
-<Figures/shelf_tiers.jpg, id=279, 1445.4pt x 813.0375pt>
+Package pdftex.def Info: Figures/floorplan_positional.jpg  used on input line 370.
+(pdftex.def)             Requested size: 396.91324pt x 223.25725pt.
+ [76]
+<Figures/shelf_tiers.jpg, id=327, 1445.4pt x 813.0375pt>
 File: Figures/shelf_tiers.jpg Graphic file (type jpg)
 <use Figures/shelf_tiers.jpg>
-Package pdftex.def Info: Figures/shelf_tiers.jpg  used on input line 312.
-(pdftex.def)             Requested size: 485.12218pt x 272.881pt.
-
-Overfull \hbox (44.10446pt too wide) in paragraph at lines 312--313
- [][] 
- []
-
-[72 <./Figures/floorplan_positional.jpg>] [73] [74 <./Figures/shelf_tiers.jpg>]
-<Figures/floorplan_basic.jpg, id=289, 1445.4pt x 813.0375pt>
+Package pdftex.def Info: Figures/shelf_tiers.jpg  used on input line 394.
+(pdftex.def)             Requested size: 396.91324pt x 223.25725pt.
+ [77 <./Figures/floorplan_positional.jpg>] [78] [79 <./Figures/shelf_tiers.jpg>]
+<Figures/floorplan_basic.jpg, id=337, 1445.4pt x 813.0375pt>
 File: Figures/floorplan_basic.jpg Graphic file (type jpg)
 <use Figures/floorplan_basic.jpg>
-Package pdftex.def Info: Figures/floorplan_basic.jpg  used on input line 327.
-(pdftex.def)             Requested size: 485.12218pt x 272.881pt.
-
-Overfull \hbox (44.10446pt too wide) in paragraph at lines 327--328
- [][] 
- []
-
-[75]
-<Figures/endcap.png, id=293, 1541.76pt x 2055.68pt>
+Package pdftex.def Info: Figures/floorplan_basic.jpg  used on input line 409.
+(pdftex.def)             Requested size: 396.91324pt x 223.25725pt.
+ [80]
+<Figures/endcap.png, id=341, 1541.76pt x 2055.68pt>
 File: Figures/endcap.png Graphic file (type png)
 <use Figures/endcap.png>
-Package pdftex.def Info: Figures/endcap.png  used on input line 336.
+Package pdftex.def Info: Figures/endcap.png  used on input line 418.
 (pdftex.def)             Requested size: 176.40439pt x 235.1906pt.
- [76 <./Figures/floorplan_basic.jpg>]
-<Figures/different_zones.png, id=298, 1541.76pt x 2055.68pt>
+ [81 <./Figures/floorplan_basic.jpg>]
+<Figures/different_zones.png, id=345, 1541.76pt x 2055.68pt>
 File: Figures/different_zones.png Graphic file (type png)
 <use Figures/different_zones.png>
-Package pdftex.def Info: Figures/different_zones.png  used on input line 343.
+Package pdftex.def Info: Figures/different_zones.png  used on input line 425.
 (pdftex.def)             Requested size: 176.40439pt x 235.1906pt.
-<Figures/gondola.png, id=299, 1541.76pt x 2055.68pt>
+<Figures/gondola.png, id=346, 1541.76pt x 2055.68pt>
 File: Figures/gondola.png Graphic file (type png)
 <use Figures/gondola.png>
-Package pdftex.def Info: Figures/gondola.png  used on input line 350.
+Package pdftex.def Info: Figures/gondola.png  used on input line 432.
 (pdftex.def)             Requested size: 176.40439pt x 235.1906pt.
- [77 <./Figures/endcap.png> <./Figures/different_zones.png>] [78 <./Figures/gondola.png>]
-<Figures/csv_template.png, id=306, 1212.78094pt x 617.30624pt>
-File: Figures/csv_template.png Graphic file (type png)
-<use Figures/csv_template.png>
-Package pdftex.def Info: Figures/csv_template.png  used on input line 364.
-(pdftex.def)             Requested size: 441.01772pt x 224.4813pt.
- [79]
-<Figures/csv_constraints.png, id=311, 523.9575pt x 614.295pt>
-File: Figures/csv_constraints.png Graphic file (type png)
-<use Figures/csv_constraints.png>
-Package pdftex.def Info: Figures/csv_constraints.png  used on input line 373.
-(pdftex.def)             Requested size: 299.88881pt x 351.60466pt.
- [80 <./Figures/csv_template.png>] [81 <./Figures/csv_constraints.png>]
-<Figures/csv_export.png, id=320, 1639.12375pt x 988.69376pt>
-File: Figures/csv_export.png Graphic file (type png)
-<use Figures/csv_export.png>
-Package pdftex.def Info: Figures/csv_export.png  used on input line 382.
-(pdftex.def)             Requested size: 441.01772pt x 266.01553pt.
- [82 <./Figures/csv_export.png>]
-Overfull \hbox (24.58823pt too wide) in paragraph at lines 393--394
+ [82 <./Figures/endcap.png> <./Figures/different_zones.png>] [83 <./Figures/gondola.png>] [84] [85] [86] [87] [88]
+Overfull \hbox (24.58823pt too wide) in paragraph at lines 490--491
 []\OT1/pnc/m/n/12 Comfort and Data In-tegrity: In-stan-ta-neous move-ment elim-i-nates the vestibulo-
  []
 
-[83] [84] [85] [86] [87]
-Overfull \hbox (1.51343pt too wide) in paragraph at lines 430--431
+[89] [90] [91] [92] [93]
+Overfull \hbox (1.51343pt too wide) in paragraph at lines 527--528
 \OT1/pnc/m/n/12 sub-scale was scored to iden-tify spe-cific func-tional strengths or de-fi-cien-cies within
  []
 
-[88]) (./04_results.tex [89] [90]
+[94]) (./04_results.tex [95]
 Chapter 4.
-) (./05_conclusions.tex [91
+) (./05_conclusions.tex [96
 
 ]
 Chapter 5.
-) (./06_recommendations.tex [92
+) (./06_recommendations.tex [97
 
 ]
 Chapter 6.
-) (./FinalManuscript.bbl [93
+) (./FinalManuscript.bbl [98
 
-] [94
+] [99
 
-] [95]
+] [100]
 LaTeX Font Info:    Trying to load font information for OT1+pcr on input line 66.
  (c:/texlive/2026/texmf-dist/tex/latex/psnfss/ot1pcr.fd
 File: ot1pcr.fd 2001/06/04 font definitions for OT1/pcr.
-) [96]
+) [101]
 Underfull \hbox (badness 10000) in paragraph at lines 90--93
 []\OT1/pnc/m/n/12 Statista.  Ad-ver-tis-ing - world-wide.  $\OT1/pcr/m/n/12 https : / / www . statista .
  []
@@ -991,7 +1019,7 @@ Underfull \hbox (badness 1371) in paragraph at lines 100--103
 \OT1/pnc/m/n/12 cost ban-ner blind-ness: Ads in-crease per-ceived work-load, hin-der vi-
  []
 
-[97]
+[102]
 Underfull \hbox (badness 10000) in paragraph at lines 120--123
 []\OT1/pnc/m/n/12 Chetana HP.  What is re-tail ad-ver-tis-ing? types, ben-e-
  []
@@ -1001,7 +1029,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 120--123
 \OT1/pnc/m/n/12 fits & ex-am-ples.  $\OT1/pcr/m/n/12 https : / / www . themediaant . com / blog /
  []
 
-[98]
+[103]
 Underfull \hbox (badness 10000) in paragraph at lines 150--153
 []\OT1/pnc/m/n/12 HIVERY.  The evo-lu-tion of planogram ef-fi-ciency:
  []
@@ -1051,12 +1079,12 @@ Underfull \hbox (badness 1939) in paragraph at lines 170--173
 []\OT1/pnc/m/n/12 Blue Yon-der.  3DVR ``RVS'' re-tail vi-su-al-i-sa-tion suite -- 3D vir-tual
  []
 
-[99]
+[104]
 Underfull \hbox (badness 10000) in paragraph at lines 180--183
 []\OT1/pnc/m/n/12 RELEX So-lu-tions.  Planogram soft-ware.  $\OT1/pcr/m/n/12 https : / / www .
  []
 
-[100]
+[105]
 Underfull \hbox (badness 1122) in paragraph at lines 210--213
 []\OT1/pnc/m/n/12 Aysu Eren-soy, Anu-radha Math-rani, Alexan-der Schnack, and Nil-u-far
  []
@@ -1066,7 +1094,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 225--228
 \OT1/pcr/m/n/12 com / en / kb / planogramming / imports-[]planogramming /
  []
 
-[101]
+[106]
 Underfull \hbox (badness 10000) in paragraph at lines 235--238
 \OT1/pcr/m/n/12 org / manual / en / latest / modeling / meshes / uv / applying _ image .
  []
@@ -1101,7 +1129,7 @@ Overfull \hbox (91.82864pt too wide) in paragraph at lines 255--258
 \OT1/pcr/m/n/12 why-[]c-[]still-[]wont-[]die-[]a-[]look-[]at-[]its-[]unmatched-[]performance-[]1028a161dc91$\OT1/pnc/m/n/12 ,
  []
 
-[102]
+[107]
 Underfull \hbox (badness 10000) in paragraph at lines 265--268
 []\OT1/pnc/m/n/12 Epic Games.  Blueprints vi-sual script-ing.  $\OT1/pcr/m/n/12 https : / / dev .
  []
@@ -1136,7 +1164,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 285--288
 \OT1/pcr/m/n/12 / / dev . epicgames . com / documentation / en-[]us / unreal-[]engine /
  []
 
-[103] [104]
+[108] [109]
 Underfull \hbox (badness 1484) in paragraph at lines 336--339
 []\OT1/pnc/m/n/12 Panagiotis Kour-te-sis, Si-mona Col-lina, Leonidas A. A. Doumas, and
  []
@@ -1151,7 +1179,7 @@ Overfull \hbox (62.02866pt too wide) in paragraph at lines 341--344
 \OT1/pcr/m/n/12 vr-[]capable-[]gpu-[]buying-[]guide-[]performance-[]specs-[]and-[]future-[]proofing$\OT1/pnc/m/n/12 ,
  []
 
-[105]
+[110]
 Underfull \hbox (badness 3930) in paragraph at lines 351--354
 []\OT1/pnc/m/n/12 Nikhil Mau-rya.  Dou-bling FPS in un-real en-gine: A scene op-
  []
@@ -1171,7 +1199,7 @@ Underfull \hbox (badness 2726) in paragraph at lines 356--360
 \OT1/pcr/m/n/12 vr-[]game-[]development-[]meta-[]quest-[]ue5-[]2026$\OT1/pnc/m/n/12 , March 2026.  Ac-
  []
 
-[106]) (./08_appendices_a_introductionandsampleguidequestions.tex [107]
+[111]) (./08_appendices_a_introductionandsampleguidequestions.tex [112]
 Appendix A.
 ) (./08_appendices_b_thesisformattingguidelines.tex [1
 
@@ -1186,18 +1214,18 @@ L3 programming layer <2026-01-19>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 7693 strings out of 467525
- 131698 string characters out of 5423209
- 535179 words of memory out of 5000000
- 36395 multiletter control sequences out of 15000+600000
+ 7769 strings out of 467525
+ 133520 string characters out of 5423209
+ 535466 words of memory out of 5000000
+ 36471 multiletter control sequences out of 15000+600000
  646421 words of font info for 93 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  87i,14n,93p,1700b,514s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/urw/courier/ucrr8a.pfb><c:/texlive/2026/texmf-dist/fonts/type1/urw/ncntrsbk/uncb8a.pfb><c:/texlive/2026/texmf-dist/fonts/type1/urw/ncntrsbk/uncr8a.pfb><c:/texlive/2026/texmf-dist/fonts/type1/urw/ncntrsbk/uncri8a.pfb>
-Output written on FinalManuscript.pdf (118 pages, 28848469 bytes).
+Output written on FinalManuscript.pdf (123 pages, 27877205 bytes).
 PDF statistics:
- 450 PDF objects out of 1000 (max. 8388607)
- 285 compressed objects within 3 object streams
+ 491 PDF objects out of 1000 (max. 8388607)
+ 296 compressed objects within 3 object streams
  0 named destinations out of 1000 (max. 500000)
- 126 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 171 words of extra memory for PDF output out of 10000 (max. 10000000)
 

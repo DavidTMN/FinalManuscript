@@ -51,7 +51,7 @@ The researchers decided on modeling Cream Silk (bottle), Safeguard (bar soap), D
 
 
 \subsection{3D Modeling Workflow}
-The researchers used Blender 5.0.1 to create the 3D models of Filipino-specific products, in particular, sachets and a bottle typically used for toiletries. Tide sachets and a Cream Silk bottle were used as reference. To reduce the models’ complexities, not every detail found in the reference products was replicated, instead prioritizing more recognizable characteristics.
+The researchers used Blender 5.0.1 to create the 3D models of Filipino-specific products, in particular: sachets, toiletry bottles, beverage bottles, and yogurt cups. Due to their popularity with Filipino consumers and the availability of materials to recreate the products, a Cream Silk bottle, Kopiko bottle, and Nestlé yogurt cup were used as reference. To reduce the models’ complexities, not every detail found in the reference products were replicated, instead prioritizing more recognizable characteristics.
 
 \begin{figure}[H]
   \centering
@@ -67,83 +67,165 @@ The researchers used Blender 5.0.1 to create the 3D models of Filipino-specific 
   \label{fig:creamsilk_bottle}
 \end{figure}
 
-For the toiletry bottle, the aim was to create a generic bottle that is wider and flat at the top, with the cap at the bottom. The researchers began with a cylinder mesh. For a lower polygon count, only 32 vertices were set. To create the general shape that is wider at the top, a loop cut was created at the top of the cylinder and scaled to be wider on the z-axis, then it was flattened by scaling that same loop to be narrower on the x-axis. The rounded curve was done by creating another loop cut where the curve should occur, selecting these vertices, moving it upwards, then adjusting the fallout. For it to later connect to the bottle cap, a small extension was added at the bottom of the bottle by selecting the bottom face, insetting it slightly, extruding it, then adding a loop cut at the bottom. Finally, the entire mesh was selected and shaded smooth. The main body is composed of 192 vertices, 161 faces, and 350 triangles.
-
+The bottle was created by starting with a 16-face cylinder mesh. Using a Kopiko 78°C bottle as a reference, the cylinder was scaled to approximately the size of the bottom portion of the bottle before the curve. The bottom face was selected and extruded slightly downward, then the edges were scaled down to create the rounded effect of the bottom of the bottle.
 \begin{figure}[H]
   \centering
-  \includegraphics[width=0.68\textwidth]{Figures/32-vertex_cylinder.png}
-  \caption{32-Vertex Cylinder}
-  \label{fig:32-vertex_cylinder}
+  \includegraphics[width=0.5\textwidth]{Figures/bottle base.png}
+  \caption{Base Cylinder Mesh}
+  \label{fig:bottle base}
 \end{figure}
 
 \begin{figure}[H]
   \centering
-  \includegraphics[width=0.68\textwidth]{Figures/toiletry_bottle_body.png}
-  \caption{Toiletry Bottle Body}
-  \label{fig:toiletry_bottle_body}
+  \includegraphics[width=0.5\textwidth]{Figures/bottle bottom.png}
+  \caption{Bottom of Cylinder Mesh}
+  \label{fig:bottle bottom}
 \end{figure}
 
-The cap was created by adding another cylinder mesh with 32 vertices and aligning it with the main body of the bottle. This was done by scaling it to a slightly smaller size on the x and y-axes, then overlapping it with the slight extension that was created at the bottom of the body. The top face of the cap was deleted to further lower the polygon count. The mesh was then selected and shaded smooth. The cap is composed of 32 vertices, 17 faces, and 46 triangles. In total, the entire model is composed of 224 vertices, 178 faces, and 396 triangles.
+The top face was selected and extruded upward to approximately the middle of the bottle where the curve is deepest, before scaling it down again to create the curve. This was extruded upward once again and scaled up to replicate the bottle’s thickness on its upper half. Finally, the bottle narrows again as it reaches its top, so the top face was extruded upward and scaled down.
 
 \begin{figure}[H]
   \centering
-  \includegraphics[width=0.68\textwidth]{Figures/bodycap.png}
-  \caption{Combined Body and Cap}
-  \label{fig:bodycap}
+  \includegraphics[width=0.5\textwidth]{Figures/bottle lower.png}
+  \caption{Extrusion at the Middle of the Bottle}
+  \label{fig:bottle lower}
 \end{figure}
-
-To replicate the usual material of such products, the researchers added material properties to each mesh as shown in the table below.
-
-\begin{table}[H]
-\small
-\centering
-\caption{Material Properties}
-\begin{tabular}{|p{4cm}|p{4.5cm}|p{4.5cm}|}
-\hline
- & Main Body & Cap \\ \hline
-Surface Roughness & 0.200 & 0.300 \\ \hline
-Coat Weight & 0.200 & 0.400 \\ \hline
-\end{tabular}
-\end{table}
 
 \begin{figure}[H]
   \centering
-  \includegraphics[width=0.68\textwidth]{Figures/bottle_material.png}
-  \caption{Toiletry Bottle with Material Properties}
-  \label{fig:bottle_material}
+  \includegraphics[width=0.5\textwidth]{Figures/bottle.png}
+  \caption{Extrusion towards the Top of the Bottle}
+  \label{fig:bottle}
 \end{figure}
 
-Packaging not specific to the Filipino market, such as boxes and cans, were outsourced as there are already many models available for these types of products. Similarly, shelf designs like gondola shelves are standard and used in many different kinds of retail environments. As such, these were also outsourced due to already existing models and in order to prioritize the development of other assets.
+To create the lip of the bottle, the top face was extruded upward and scaled slightly up. Finally, to create the cap, the top face was extruded upward with no additional scaling. To prevent the bottle lid and cap from smoothing along with the rest of the bottle, these edges were marked sharp before shading the whole object with Auto Smooth.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.5\textwidth]{Figures/bottle cap.png}
+  \caption{Bottle with Cap}
+  \label{fig:bottle cap}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.5\textwidth]{Figures/bottle final.png}
+  \caption{Bottle with Auto Smooth}
+  \label{fig:bottle final}
+\end{figure}
+
+The yogurt cup was created by starting with a cube mesh scaled roughly the size of a Nestlé yogurt cup. The flat lid that extends beyond the cup’s parameter and connects with other cups to form a package was created by making a loop cut near the top of the cube and another loop cut directly under the first cut, selecting all of the first loop cut’s faces, and scaling the selection up. Finally, to create the rounded corners of the Nestle yogurt cup, each of the main body’s corner edges were selected and beveled to 3 segments. Finally, the cup was shaded with Auto Smooth.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.5\textwidth]{Figures/yogurt base.png}
+  \caption{Base Yogurt Mesh}
+  \label{fig:yogurt base}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.5\textwidth]{Figures/yogurt bevel.png}
+  \caption{Bevelled Edges of Yogurt}
+  \label{fig:yogurt bevel}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.5\textwidth]{Figures/yogurt cup.png}
+  \caption{Yogurt with Auto Smooth}
+  \label{fig:yogurt cup}
+\end{figure}
+
+For the environment, a gondola rack with five shelves was modeled. This was done by creating a cube mesh with a width of 1.1 meters and a height of 1.88 meters. Five loop cuts were made horizontally along the cube where the shelves would sit, and four more cuts were made under the upper four based on each shelf’s thickness. These five rectangular faces were selected and extruded forward. The bottom edges of each shelf were also moved further than the top edges to represent the shape of gondola shelves as found in Filipino supermarkets. Supermarket shelves are also hollow underneath, so the bottom faces of each shelf were selected and extruded into the shelves.
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.5\textwidth]{Figures/shelf no grate.png}
+  \caption{Base Shelf Mesh}
+  \label{fig:shelf no grate}
+\end{figure}
+
+For the grates on each shelf, a cube mesh was created and six horizontal  and two vertical loop cuts were made. The two outermost sections of the grate are the bars at the side. The rack was made vertically symmetrical so the width can be adjusted through both Blender and Unreal Engine by simply scaling the shelf horizontally.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.5\textwidth]{Figures/shelf final.png}
+  \caption{Final Shelf Mesh with Grates}
+  \label{fig:shelf final}
+\end{figure}
 
 \subsection{2D-to-3D Texture Mapping}
-For the pre-existing products that are available to users without needing to import their own designs, textures were mapped onto the 3D assets by importing 2D images and manually wrapping them around the model. This process was done in Blender. Under the Shader tab, a new Image Texture with the desired design was added and connected to the base color of the mesh, with the Extension set to Clip. This was then modified to properly fit the mesh under the UV Editing Tab. Since the Cream Silk bottle in particular only needs the design on the front of the bottle to be visible, only the front faces were given the base color with the image texture. The rest of the faces were set to have a white base color.
+Blender 5.0.1 was used to generate the UV map for each model. This was done by grouping sections of the product into its distinct components and marking the edges of these components as seams. On a model like the Kopiko bottle, this would be the cap, the label, and the plastic bottle itself.
 
 \begin{figure}[H]
   \centering
-  \includegraphics[width=0.68\textwidth]{Figures/added_image_texture.png}
-  \caption{Added Image Texture}
-  \label{fig:added_image_texture}
+  \includegraphics[width=0.3\textwidth]{Figures/marking seam bottle.png}
+  \caption{Marking a Seam on the Bottle}
+  \label{fig:marking seam bottle}
 \end{figure}
 
 \begin{figure}[H]
   \centering
-  \includegraphics[width=0.68\textwidth]{Figures/before_alignment.png}
-  \caption{Before Manual Modification}
-  \label{fig:before_alignment}
+  \includegraphics[width=0.3\textwidth]{Figures/marked seam bottle.png}
+  \caption{Resulting Marked Seam}
+  \label{fig:marked seam bottle}
+\end{figure}
+
+For cylindrical objects like the Kopiko bottle, an additional seam was marked going down one of the vertical edges of the label. This created a section on the UV map that accepts a flat label that wraps around the cylindrical object.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.3\textwidth]{Figures/all seams marked.png}
+  \caption{Vertical Seam on the Bottle}
+  \label{fig:all seams marked}
+\end{figure}
+
+After marking all of the necessary seams, the model was then unwrapped. The method used was Angle Based and a margin of 0.100 was applied. The generated map could then be found under the UV Editing tab.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.3\textwidth]{Figures/angle based unwrap.png}
+  \caption{Selection of Angle Based Unwrap}
+  \label{fig:angle based unwrap}
+\end{figure}
+
+This map was exported by clicking UV and Export UV Layout. The exported map was labeled with each section’s respective component name and will be provided to users as reference for user-made textures. The uploaded file must align its components with the components on the UV map, and the texture will automatically wrap around the object on its own.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.68\textwidth]{Figures/uv export.png}
+  \caption{Exporting UV Layout}
+  \label{fig:uv export}
 \end{figure}
 
 \begin{figure}[H]
   \centering
-  \includegraphics[width=0.68\textwidth]{Figures/after_alignment_with_uv_editing_tab.png}
-  \caption{After Alignment in the UV Editing Tab}
-  \label{fig:after_alignment_with_uv_editing_tab}
+  \includegraphics[width=0.68\textwidth]{Figures/uv unlabelled.png}
+  \caption{UV Map}
+  \label{fig:uv unlabelled}
+\end{figure}
+
+Since the shelves are standard and will not be customized by the user, the shelf textures were created in Blender through the Material Properties tab.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.2\textwidth]{Figures/material grate.png}
+  \caption{Texture of the Grates}
+  \label{fig:material grate}
 \end{figure}
 
 \begin{figure}[H]
   \centering
-  \includegraphics[width=0.68\textwidth]{Figures/final_creamsilk_bottle.png}
-  \caption{Final Cream Silk Bottle}
-  \label{fig:final_creamsilk_bottle}
+  \includegraphics[width=0.2\textwidth]{Figures/material else.png}
+  \caption{Texture of the Rest of the Mesh}
+  \label{fig:material else}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.2\textwidth]{Figures/material red.png}
+  \caption{Texture of Shelf Faces}
+  \label{fig:material red}
 \end{figure}
 
 \subsection{Technical Constraints}
@@ -258,7 +340,7 @@ Standalone & Isolated display units positioned within an open space. \\ \hline
 
 \begin{figure}[H]
   \centering
-  \includegraphics[width=1.1\textwidth]{Figures/floorplan_aisle.jpg}
+  \includegraphics[width=0.9\textwidth]{Figures/floorplan_aisle.jpg}
   \caption{Master Environment Floor Plan: Aisle Zones}
   \label{fig:floorplan_aisle}
 \end{figure}
@@ -285,7 +367,7 @@ Corner & Acts as a convergence point of two perimeter walls where peripheral vis
 
 \begin{figure}[H]
   \centering
-  \includegraphics[width=1.1\textwidth]{Figures/floorplan_positional.jpg}
+  \includegraphics[width=0.9\textwidth]{Figures/floorplan_positional.jpg}
   \caption{Master Environment Floor Plan: Positional Zones}
   \label{fig:floorplan_positional}
 \end{figure}
@@ -309,7 +391,7 @@ Bottom Shelf & The lowest tier of the gondola, positioned at knee to floor level
 \end{table}
 \begin{figure}[H]
   \centering
-  \includegraphics[width=1.1\textwidth]{Figures/shelf_tiers.jpg}
+  \includegraphics[width=0.9\textwidth]{Figures/shelf_tiers.jpg}
   \caption{Shelf Tier Illustration}
   \label{fig:shelf_tiers}
 \end{figure}
@@ -324,7 +406,7 @@ To facilitate the creation of each distinct scenario, a master grocery store env
 
 \begin{figure}[H]
   \centering
-  \includegraphics[width=1.1\textwidth]{Figures/floorplan_basic.jpg}
+  \includegraphics[width=0.9\textwidth]{Figures/floorplan_basic.jpg}
   \caption{Example Floorplan of Master Environment}
   \label{fig:floorplan_basic.}
 \end{figure}
@@ -335,14 +417,14 @@ Additionally, direct reference is taken from actual supermarkets located in the 
   \centering
   \includegraphics[width=0.4\textwidth]{Figures/endcap.png}
   \caption{Endcap Gondola Shelf with Hooks}
-  \label{fig:endcao.}
+  \label{fig:endcap}
 \end{figure}
 
 \begin{figure}[H]
   \centering
   \includegraphics[width=0.4\textwidth]{Figures/different_zones.png}
   \caption{Gondola Shelves in Different Zones}
-  \label{fig:endcap}
+  \label{fig:zones}
 \end{figure}
 
 \begin{figure}[H]
@@ -355,34 +437,49 @@ Additionally, direct reference is taken from actual supermarkets located in the 
 Consequently, certain combinations of products and fixtures are intentionally excluded from the initial scenarios and/or master environment to prevent the creation of unrealistic scenarios that could disrupt participant immersion. For example, unexpected combinations such as fresh produce found within glass-top chest freezers located adjacent to the checkout counter will not be represented. However, while the master environment and initial  scenarios are built upon merchandising observations, the underlying CSV-driven system allows researchers the flexibility to populate any display with any product category to test specific experimental hypotheses in relation to products themselves.
 
 \subsection{Automated Shelf Population}
-To facilitate rapid iteration and experimental flexibility, the application uses a data-driven system to populate shelves. Product layouts are generated via CSV file imports, which may either be manually created or edited using the provided excel template, allowing for the precise placement of assets based on real-world planogram data. Furthermore, the application supports user customization for product textures and scenarios. This ensures that the virtual environment can be updated to reflect current branding and merchandising trends without needed structural changes to the level design.
+To facilitate rapid iteration and experimental flexibility, the application uses a data-driven system to populate shelves. A shelf layout, referred to as a scenario, may be prepared in a spreadsheet and saved as a CSV file, or arranged directly inside the application through an in-game shelf editor. Both methods follow the same rules and produce the same file format. A layout made in the editor can therefore be saved, refined in a spreadsheet, and loaded again without opening Unreal Engine.
 
-Unreal Engine serve as the functional engine that translates static CSV data into the fully realized retail environment. The process begins during the level initialization phase, where, using the native C++ language of UE5, a function parses every product entry imported from the CSV. Iterating through the data, the specific characteristics of each item is extracted, such as unique Product ID, X-Axis orientation, and Y-axis offset. The function then calculates the precise 3D world location by multiplying grid indices with a predefined spatial offset, ensuring that products are placed accurately and consistently across the virtual shelves.
+Product information is kept separate from shelf layouts. Two Unreal Engine Data Tables describe each product. The first stores its display name, price, and category, while the second stores its 3D model, thumbnail, dimensions, and orientation. Both tables share a product ID, which scenarios use to refer to the product. The tables are maintained in the Unreal Engine editor, so adding a new product still requires engine access, whereas arranging existing products does not.
 
-\begin{figure}[H]
-  \centering
-  \includegraphics[width=1\textwidth]{Figures/csv_template.png}
-  \caption{Sample Spreadsheet Template}
-  \label{fig:csv_template}
-\end{figure}
+Every stocking space is identified by three values: the fixture, the tier (shelf level), and the section within that tier. Each row of a scenario file describes one such space, using the columns in Table \ref{tab:scenario_columns}.
 
-Utilizing C++ also provides a robust framework for high-level data validation that ensures the simulation remains technically stable and meets the defined constraints. The C++ logic iterates through the row map of the imported Data Table before any actors are spawned, performing fail-fast checks for missing primary keys, malformed data, invalid data, or null references. For instance, the code can verify that a Product ID exists within the project’s asset library, effectively preventing crashes or visual errors caused by references to non-existent 3D models. The system can also validate spatial logic by checking if assigned slot coordinates exceed the physical dimensions of the shelf model or if multiple products have been assigned to the same coordinate, flagging these as collision errors.
+\begin{table}[H]
+\small
+\centering
+\caption{Scenario CSV Columns}
+\begin{tabular}{|p{4cm}|p{9cm}|}
+\hline
+\textbf{Column} & \textbf{Description} \\ \hline
+fixtureId & The shelf being stocked, such as WallA\_01. \\ \hline
+tier & The shelf level, where 0 is the lowest. \\ \hline
+section, sections & The position within the level, counted from the shopper's left, and the number of equal sections the level is divided into (1 to 8). \\ \hline
+productId,\newline productName & The product to place, identified by its ID or display name. \\ \hline
+facings, depth & The number of units placed side by side and the number of rows from front to back. \\ \hline
+facingGap, depthGap & The space between units in centimeters, from side to side and from front to back. \\ \hline
+\end{tabular}
+\label{tab:scenario_columns}
+\end{table}
 
-\begin{figure}[H]
-  \centering
-  \includegraphics[width=0.68\textwidth]{Figures/csv_constraints.png}
-  \caption{Contraints Located in Template}
-  \label{fig:csv_constraints}
-\end{figure}
+When a scenario is loaded, the application computes the position of each unit from the product's dimensions, the specified gaps, and the size of the section. Users therefore specify quantities and spacing rather than coordinates. Loading a scenario replaces the current layout, and any level not listed in the file is emptied.
 
-This procedural approach ensures that the virtual environment can be updated to reflect branding, merchandising, orientation, and placement alterations without requiring structural changes to the level design. By separating the content of the CSV data from the logic of the spawning engine, users can rapidly swap between different experimental scenarios, such as testing the impact of eye-level versus bottom-shelf placement, by simply re-importing a different spreadsheet. Ultimately, this alignment with industry-standard data formats allows the simulation to function as a high-fidelity tool for retail analysts, enabling them to validate shelf strategies effectively before physical implementation.
+The system checks each file before changing the shelves. Unknown products, invalid numbers, and inconsistent sections are reported by row number, and the file is not applied until they are corrected. If the requested quantity exceeds the available space, it is reduced to the maximum that fits. A product that cannot fit at all is not placed. Both cases are reported to the user.
 
-\begin{figure}[H]
-  \centering
-  \includegraphics[width=1\textwidth]{Figures/csv_export.png}
-  \caption{Export Data as CSV}
-  \label{fig:csv_export}
-\end{figure}
+By separating layouts from the store environment, users can switch between experimental scenarios, such as eye-level versus bottom-shelf placement, by loading a different file. This allows retail analysts to compare shelf strategies before physical implementation without modifying the level.
+
+\subsection{Instancing Strategy}
+Products are rendered using Unreal Engine's Instanced Static Mesh (ISM) component. Each shelf section has its own ISM component, which draws all copies of its product together instead of treating every unit as a separate object. This reduces rendering overhead while still allowing a section to be restocked or rearranged during use. Shelf frames are not instanced, and each fixture uses a regular static mesh.
+
+Other approaches were considered. Hierarchical Instanced Static Meshes are mainly beneficial over long viewing distances, which are uncommon in a single enclosed store. Merging meshes would prevent products from being rearranged at runtime, while automatic draw-call batching depends on conditions that cannot be guaranteed when layouts change. ISM was therefore the most suitable option for an environment whose layouts are edited by the user.
+
+\subsection{Shelf Fixtures and In-Game Editing}
+\paragraph{Shelf Fixtures}\mbox{}\\
+A fixture represents one complete shelving unit. Its 3D model and the position and size of each level are stored in a reusable definition, so shelves of the same type share one set of measurements. The gondola, the only fixture type currently implemented, has five levels. When a gondola is added to the store, its levels are immediately available for stocking, and each level may be divided into as many as eight equal sections. The remaining display types are planned as additional fixtures using the same approach.
+
+\paragraph{Shelf Editor}\mbox{}\\
+The shelf editor allows non-technical users to arrange products without spreadsheets or Unreal Engine. It is operated with a mouse and keyboard, separately from the VR experience. After opening the editor, the user selects a shelf section, searches for a product by name or category, and sets its facings, depth, and gaps. The editor displays how many units fit and can fill in the maximum quantity. Users may also divide a level, clear shelves, and save or load scenarios.
+
+\paragraph{Resulting Composition}\mbox{}\\
+The system separates product information, shelf structure, and scenario layouts. Core functions, such as positioning, validation, and file handling, are written in C++, while Blueprints are used for configuration and the visual layout of the interface. New products or layouts can therefore be added without changing how shelves work, and changes to a shelf type can be made in one place.
 
 \subsection{User Parameters, Locomotion and Control}
 The navigation and control system for the simulation is designed to prioritize both ergonomic accuracy and technical stability. To ensure the virtual perspective simulates real life, the application includes a calibration phase where the virtual camera height is adjustable prior to navigating the scenarios. This adjustable parameter allows for precise alignment with each participant's actual physical stature. By matching the user’s real-world eye level, the system ensures that gaze angles and behavior are recorded with high ecological validity.
